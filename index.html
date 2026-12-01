@@ -120,6 +120,14 @@ nav a:hover{opacity:1;color:var(--gold)}
 /* gallery */
 .video{position:relative;aspect-ratio:16/9;max-width:100%;margin-bottom:24px;background:var(--navy)}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.real{margin:0 0 28px}
+.real h3{font-size:17px;color:var(--navy);margin:0 0 4px}
+.real p{margin:0 0 12px;color:var(--muted);font-size:14px}
+.real-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,190px));gap:8px}
+.real-grid figure{margin:0}
+.real-grid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.real-grid figcaption{font-size:13px;color:var(--muted);margin-top:4px}
+@media (max-width:600px){.real-grid{grid-template-columns:repeat(3,1fr)}}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
 .gal img{aspect-ratio:4/3;object-fit:cover;width:100%;cursor:zoom-in}
 .lb{position:fixed;inset:0;background:rgba(10,16,28,.92);display:flex;align-items:center;justify-content:center;z-index:100;padding:20px}
@@ -308,6 +316,17 @@ else if(h.indexOf('pf.kakao.com')>-1){fbq('track','Contact',{content_name:'카�
   <div class="wrap">
     <div class="sec-head"><span class="eyebrow">Gallery</span><h2>홍보영상 · 갤러리</h2></div>
     <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Axe63LKENEo?rel=0" title="[입지영상] 힐스테이트 장안 센트럴" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <div class="real">
+      <h3>실제 호실 사진</h3>
+      <p>준공된 단지에서 직접 촬영한 호실과 조망입니다. 방문하시면 직접 보실 수 있어요.</p>
+      <div class="real-grid">
+        <figure><img src="assets/real/real1.jpg" alt="힐스테이트 장안 센트럴 78타입 실제 호실 거실 · 채광" loading="lazy" width="390" height="294"><figcaption>거실 · 채광</figcaption></figure>
+        <figure><img src="assets/real/real2.jpg" alt="힐스테이트 장안 센트럴 78타입 실제 호실 거실" loading="lazy" width="390" height="294"><figcaption>거실</figcaption></figure>
+        <figure><img src="assets/real/real3.jpg" alt="힐스테이트 장안 센트럴 78타입 실제 호실 주방" loading="lazy" width="390" height="294"><figcaption>주방</figcaption></figure>
+        <figure><img src="assets/real/real4.jpg" alt="힐스테이트 장안 센트럴 78타입 실제 호실 실제 조망 1" loading="lazy" width="390" height="294"><figcaption>실제 조망 1</figcaption></figure>
+        <figure><img src="assets/real/real5.jpg" alt="힐스테이트 장안 센트럴 78타입 실제 호실 실제 조망 2" loading="lazy" width="390" height="294"><figcaption>실제 조망 2</figcaption></figure>
+      </div>
+    </div>
     <div class="gal">
       <img src="https://hillstatecentral.web.app/img/hero.c454cd80.jpg" alt="힐스테이트 장안 센트럴 투시도" loading="lazy">
       <img src="card/card.jpg?v=1201" alt="100% 분양완료 계약해지분 특별혜택 안내" loading="lazy" style="object-position:top">
