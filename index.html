@@ -32,7 +32,7 @@ h1,h2,h3{text-wrap:balance;margin:0}
 .sec{padding-block:88px}
 .sec.alt{background:var(--bg-alt)}
 .sec-head{display:grid;gap:10px;margin-bottom:40px}
-.sec-head h2{font-family:var(--serif);font-size:clamp(26px,3.4vw,36px);color:var(--navy)}
+.sec-head h2{word-break:keep-all;font-family:var(--serif);font-size:clamp(26px,3.4vw,36px);color:var(--navy)}
 .sec-head p{margin:0;color:var(--muted)}
 
 /* header */
@@ -135,6 +135,15 @@ nav a:hover{opacity:1;color:var(--gold)}
 .faq details[open] summary::after{content:"−"}
 .faq p{margin:10px 0 0;color:var(--muted)}
 
+/* why & steps */
+.why-grid .big{font-family:var(--serif);font-size:28px;color:var(--gold);line-height:1.1}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:28px;counter-reset:st;list-style:none;padding:0}
+.steps li{background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--navy);padding:20px;counter-increment:st}
+.steps li::before{content:"STEP " counter(st);display:block;font-size:12px;letter-spacing:.14em;color:var(--gold);font-weight:700;margin-bottom:6px}
+.steps b{display:block;color:var(--navy);font-size:17px;margin-bottom:4px}
+.steps span{color:var(--muted);font-size:15px}
+.note{margin:18px 0 0;font-size:13px;color:var(--muted)}
+
 /* contact */
 .contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px}
 @media (max-width:800px){.contact{grid-template-columns:1fr}}
@@ -211,6 +220,24 @@ else if(h.indexOf('pf.kakao.com')>-1){fbq('track','Contact',{content_name:'카�
       <ul><li>분양가 10% 할인</li><li>잔금 10% 2년 유예</li><li>유예기간 이자지원</li><li>호실별 옵션비 무상지원</li><li>예약방문 후 계약 시 순금 2돈</li></ul>
     </div>
     <a class="btn navy" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">잔여 호실 카톡 문의</a>
+  </div>
+</section>
+
+<section class="sec" id="why">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Why Now</span><h2>지금 78타입을 보셔야 하는 이유</h2><p>새로 공급되는 물량이 아니라, 이미 100% 분양이 끝난 단지에서 나온 계약해지분입니다.</p></div>
+    <div class="loc-grid why-grid">
+      <article><span class="big">준공</span><h3>보고 고르는 집</h3><p>이미 지어진 단지라 조감도가 아닌 실제 동·호수와 조망, 마감을 직접 확인하고 계약하실 수 있습니다.</p></article>
+      <article><span class="big">입주</span><h3>기다림 없이 바로 입주</h3><p>공사 기간을 기다릴 필요 없이 계약 후 바로 입주 일정을 잡을 수 있어 이사·전세 만기 일정에 맞추기 좋습니다.</p></article>
+      <article><span class="big">78㎡</span><h3>가족이 사는 판상형 쓰리룸</h3><p>전용 78.38㎡ 판상형 쓰리룸에 거실통합형이 무상 제공되어 3~4인 가족 실거주에 알맞습니다.</p></article>
+      <article><span class="big">혜택</span><h3>처음 부담을 줄인 조건</h3><p>분양가 10% 할인에 잔금 10%를 2년 유예하고 유예기간 이자까지 지원해, 입주 때 필요한 목돈 부담을 덜었습니다.</p></article>
+    </div>
+    <ol class="steps">
+      <li><b>상담 예약</b><span>카톡이나 전화 1670-1359로 원하시는 날짜와 시간을 알려주세요.</span></li>
+      <li><b>홍보관 방문</b><span>혜택 조건과 대출 가능 여부를 상담받고, 남아 있는 호실을 안내받으세요.</span></li>
+      <li><b>호실 선택 · 계약</b><span>마음에 드는 호실로 계약하시면 예약 방문 고객께 순금 2돈을 드립니다.</span></li>
+    </ol>
+    <p class="note">* 분양가 할인은 최초 원분양가 대비 10%이며, 이자지원은 잔금 유예 2년 기간의 이자에 한합니다. 혜택은 호실·계약조건에 따라 다르며 조기 종료될 수 있습니다.</p>
   </div>
 </section>
 
@@ -304,6 +331,8 @@ else if(h.indexOf('pf.kakao.com')>-1){fbq('track','Contact',{content_name:'카�
       <details><summary>지금 계약할 수 있는 타입은 무엇인가요?</summary><p>전 타입 100% 분양이 완료되었고, 78타입 계약해지분만 선착순으로 계약을 받고 있습니다.</p></details>
       <details><summary>바로 입주할 수 있나요?</summary><p>준공이 끝난 단지로 계약 후 바로 입주 일정을 잡으실 수 있습니다. 호실별 일정은 상담 때 안내해 드립니다.</p></details>
       <details><summary>특별혜택은 무엇인가요?</summary><p>계약해지분에 한해 최초 원분양가 대비 10% 할인, 잔금 10% 2년 유예와 유예기간 이자지원, 호실별 옵션비 무상지원이 적용됩니다. 사전 예약 후 방문해 계약하시면 순금 2돈을 드립니다. 혜택은 호실·계약조건에 따라 다르며 조기 종료될 수 있습니다.</p></details>
+      <details><summary>대출은 얼마나 받을 수 있나요?</summary><p>대출 가능 여부와 한도·금리는 개인의 소득과 신용, 보유 주택 수에 따라 달라집니다. 상담 때 조건을 확인해 맞는 방법을 안내해 드립니다.</p></details>
+      <details><summary>잔금 유예와 이자지원은 어떻게 되나요?</summary><p>잔금 중 10%를 2년간 미뤄 내실 수 있고, 그 2년 동안 발생하는 이자는 지원해 드립니다. 자세한 조건은 계약 전 상담 때 서면으로 확인해 드립니다.</p></details>
       <details><summary>주차는 몇 대 가능한가요?</summary><p>총 365대로 세대당 약 1대 수준입니다.</p></details>
       <details><summary>상담이나 방문은 어떻게 하나요?</summary><p>카카오톡 상담 또는 대표전화 1670-1359로 연락 주시면 원하시는 시간에 방문 일정을 잡아 드립니다.</p></details>
     </div>
@@ -316,6 +345,7 @@ else if(h.indexOf('pf.kakao.com')>-1){fbq('track','Contact',{content_name:'카�
     <div class="contact">
       <dl class="cinfo">
         <div><dt>대표전화</dt><dd><a class="tel-big" href="tel:1670-1359">1670-1359</a></dd></div>
+        <div><dt>홍보관 (방문 상담)</dt><dd>서울시 동대문구 장안동 366-7, 1층 103호<br><small style="color:var(--muted)">방문 전 카톡·전화로 예약해 주세요</small></dd></div>
         <div><dt>현장 주소</dt><dd>서울시 동대문구 장한로 110<br>(구)경남관광호텔</dd></div>
         <div><dt>대중교통</dt><dd>지하철 5호선 장한평역 도보 10분</dd></div>
         <div><dt>자가용</dt><dd>천호대로 이용 · 동부간선도로 장한평 방면</dd></div>
