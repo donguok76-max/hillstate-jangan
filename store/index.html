@@ -438,7 +438,7 @@ else if(h.indexOf('pf.kakao.com')>-1){fbq('track','Contact',{content_name:'상�
   tabs.forEach(function(b){b.addEventListener('click',function(){show(b);});});
   var h=location.hash.replace('#','');var m={b1:'t-b1','1f':'t-1f','2f':'t-2f'};if(m[h])show(document.getElementById(m[h]));
   // visit form
-  var ENDPOINT='__ENDPOINT__';
+  var ENDPOINT='https://script.google.com/macros/s/AKfycbxvYO4mbeC_KOOlYDzJ3eCYIu8r7HjxzzPpDYOiFaY0Ri1_gUA3vkQVBqqMW5YA15jMVw/exec';
   var ds=document.getElementById('vdate'),wd='일월화수목금토';
   var o=document.createElement('option');o.value='';o.textContent='날짜 선택';ds.appendChild(o);
   for(var i=0;i<21;i++){var d=new Date();d.setDate(d.getDate()+i);var mm=('0'+(d.getMonth()+1)).slice(-2),dd=('0'+d.getDate()).slice(-2);
