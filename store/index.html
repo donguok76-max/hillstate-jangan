@@ -59,6 +59,8 @@ nav a:hover{opacity:1;color:var(--gold)}
 .btn.kakao{background:var(--kakao);color:var(--kakao-ink)}
 .btn.tel{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
 .btn.navy{background:var(--navy);color:#fff}
+.btn.gold{background:var(--gold);color:#fff}
+.btn.line{background:transparent;color:var(--navy);border:1px solid var(--navy)}
 .btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .kk{width:20px;height:20px}
 
@@ -146,7 +148,7 @@ footer b{color:#fff;font-family:var(--serif);font-size:16px}
 .fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:grid;gap:10px;z-index:60}
 .fab a{display:flex;align-items:center;gap:8px;padding:13px 18px;border-radius:30px;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.18)}
 .fab .k{background:var(--kakao);color:var(--kakao-ink)}
-.fab .t{background:var(--navy);color:#fff}
+.fab .t{background:var(--gold);color:#fff}
 @media (max-width:600px){
   .wrap{padding-inline:16px}
   .fab{left:0;right:0;bottom:0;grid-template-columns:1fr 1fr;gap:0;padding-bottom:env(safe-area-inset-bottom,0px);background:var(--navy)}
@@ -190,11 +192,11 @@ else if(h.indexOf('pf.kakao.com')>-1){fbq('track','Contact',{content_name:'상�
     <span class="badge">100% 완판 상가 · 계약해지분</span>
     <div class="loc">서울 동대문구 장한로 110 · 힐스테이트 장안 센트럴 단지 내 상가</div>
     <h1>장안동 대로변 힐스테이트 상가<br><em>계약해지분 파격 분양가 혜택</em></h1>
-    <p class="lead">100% 분양 완판 후 계약해지로 시행사 보유분이 된 6개 호실을 파격 분양가 혜택으로 다시 공급합니다. 조건은 광고에 공개하지 않고 1:1 상담에서만 안내드려요. 지하1층 1호실, 1층 2호실, 2층 3호실.</p>
+    <p class="lead">100% 분양 완판 후 계약해지로 시행사 보유분이 된 6개 호실을 파격 분양가 혜택으로 다시 공급합니다. 분양가는 광고에 공개하지 않고, 전화 상담과 홍보관 방문 시 담당자가 직접 안내드립니다. 지하1층 1호실, 1층 2호실, 2층 3호실.</p>
     <div class="facts"><span>장한로(6차로) 대로변</span><span>장안동 맛의거리 입구</span><span>오피스텔 369실 단지 내 상가</span><span>일반상업지역</span></div>
     <div class="cta">
-      <a class="btn kakao" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener"><svg class="kk" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.8 5.3 4.6 6.7l-1 3.6c-.1.4.3.7.6.5l4.2-2.8c.5.1 1.1.1 1.6.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>카톡 상담하기</a>
-      <a class="btn tel" href="tel:1670-1359">전화 1670-1359</a>
+      <a class="btn gold" href="tel:1670-1359">☎ 분양가 전화 상담 1670-1359</a>
+      <a class="btn kakao" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener"><svg class="kk" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.8 5.3 4.6 6.7l-1 3.6c-.1.4.3.7.6.5l4.2-2.8c.5.1 1.1.1 1.6.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>카톡으로 통화 예약</a>
     </div>
   </div>
 </section>
@@ -203,9 +205,9 @@ else if(h.indexOf('pf.kakao.com')>-1){fbq('track','Contact',{content_name:'상�
   <div class="wrap">
     <div>
       <strong><em>100% 완판 상가</em> 계약해지분 · 시행사 보유분 파격 분양가 혜택</strong>
-      <ul><li>계약해지분 6개 호실 한정</li><li>최초 분양가 대비 파격 분양가</li><li>즉시 계약 가능</li><li>「분양가 얼마예요?」 카톡 한 줄이면 바로 안내</li></ul>
+      <ul><li>계약해지분 6개 호실 한정</li><li>최초 분양가 대비 파격 분양가</li><li>즉시 계약 가능</li><li>분양가는 전화·방문 상담 시 담당자가 직접 안내</li></ul>
     </div>
-    <a class="btn navy" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">파격 분양가 카톡으로 확인</a>
+    <a class="btn navy" href="tel:1670-1359">☎ 파격 분양가 전화로 확인</a>
   </div>
 </section>
 
@@ -223,7 +225,7 @@ else if(h.indexOf('pf.kakao.com')>-1){fbq('track','Contact',{content_name:'상�
 
 <section class="sec alt" id="floors">
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">Available Units</span><h2>층별 계약해지 호실</h2><p>도면의 빨간색 호실이 이번 계약해지분입니다. 도면을 누르면 크게 볼 수 있어요.</p></div>
+    <div class="sec-head"><span class="eyebrow">Available Units</span><h2>층별 계약해지 호실</h2><p>도면의 빨간색 호실이 이번 계약해지분입니다. 호실별 분양가는 전화로 안내드려요.</p></div>
 
     <div class="tabs" role="tablist" aria-label="층 선택">
       <button role="tab" id="t-b1" aria-controls="f-b1" aria-selected="false">지하1층<span>1호실</span></button>
@@ -242,7 +244,8 @@ else if(h.indexOf('pf.kakao.com')>-1){fbq('track','Contact',{content_name:'상�
           <h3>B10호<small>지하1층</small></h3>
           <dl><dt>전용면적</dt><dd>65.62㎡ (19.85평)</dd><dt>계약면적</dt><dd>117.61㎡ (35.57평)</dd></dl>
           <p class="pt">지하1층에서 전용면적이 가장 넓은 호실. 입주민 커뮤니티(피트니스) 바로 옆 라인.</p>
-          <a class="btn kakao" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">B10호 카톡 문의</a>
+          <a class="btn navy" href="tel:1670-1359">☎ B10호 분양가 전화 문의</a>
+          <a class="btn line" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">카톡으로 통화 예약</a>
         </article>
       </div>
     </div>
@@ -258,14 +261,16 @@ else if(h.indexOf('pf.kakao.com')>-1){fbq('track','Contact',{content_name:'상�
           <h3>103호<small>1층</small></h3>
           <dl><dt>전용면적</dt><dd>42.27㎡ (12.79평)</dd><dt>계약면적</dt><dd>75.75㎡ (22.92평)</dd></dl>
           <p class="pt">장한로 대로변 1층 전면 호실. 오픈형 통로 입구 쪽.</p>
-          <a class="btn kakao" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">103호 카톡 문의</a>
+          <a class="btn navy" href="tel:1670-1359">☎ 103호 분양가 전화 문의</a>
+          <a class="btn line" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">카톡으로 통화 예약</a>
         </article>
         <article class="unit">
           <div class="top"><span class="tag">계약해지분</span></div>
           <h3>125호<small>1층</small></h3>
           <dl><dt>전용면적</dt><dd>43.50㎡ (13.16평)</dd><dt>계약면적</dt><dd>77.97㎡ (23.59평)</dd></dl>
           <p class="pt">코너 호실. 공개공지 광장과 썬큰 바로 옆.</p>
-          <a class="btn kakao" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">125호 카톡 문의</a>
+          <a class="btn navy" href="tel:1670-1359">☎ 125호 분양가 전화 문의</a>
+          <a class="btn line" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">카톡으로 통화 예약</a>
         </article>
       </div>
     </div>
@@ -281,21 +286,24 @@ else if(h.indexOf('pf.kakao.com')>-1){fbq('track','Contact',{content_name:'상�
           <h3>207호<small>2층</small></h3>
           <dl><dt>전용면적</dt><dd>35.77㎡ (10.82평)</dd><dt>계약면적</dt><dd>64.10㎡ (19.39평)</dd></dl>
           <p class="pt">에스컬레이터 인근, 2층 중앙 동선 호실.</p>
-          <a class="btn kakao" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">207호 카톡 문의</a>
+          <a class="btn navy" href="tel:1670-1359">☎ 207호 분양가 전화 문의</a>
+          <a class="btn line" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">카톡으로 통화 예약</a>
         </article>
         <article class="unit">
           <div class="top"><span class="tag">계약해지분</span></div>
           <h3>224호<small>2층</small></h3>
           <dl><dt>전용면적</dt><dd>35.87㎡ (10.85평)</dd><dt>계약면적</dt><dd>64.29㎡ (19.45평)</dd></dl>
           <p class="pt">2층 코너 호실.</p>
-          <a class="btn kakao" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">224호 카톡 문의</a>
+          <a class="btn navy" href="tel:1670-1359">☎ 224호 분양가 전화 문의</a>
+          <a class="btn line" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">카톡으로 통화 예약</a>
         </article>
         <article class="unit">
           <div class="top"><span class="tag">계약해지분</span></div>
           <h3>227호<small>2층</small></h3>
           <dl><dt>전용면적</dt><dd>38.67㎡ (11.70평)</dd><dt>계약면적</dt><dd>69.31㎡ (20.97평)</dd></dl>
           <p class="pt">엘리베이터 코어와 가까운 호실.</p>
-          <a class="btn kakao" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">227호 카톡 문의</a>
+          <a class="btn navy" href="tel:1670-1359">☎ 227호 분양가 전화 문의</a>
+          <a class="btn line" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">카톡으로 통화 예약</a>
         </article>
       </div>
     </div>
@@ -337,9 +345,9 @@ else if(h.indexOf('pf.kakao.com')>-1){fbq('track','Contact',{content_name:'상�
   <div class="wrap">
     <div class="sec-head"><span class="eyebrow">Process</span><h2>상담부터 계약까지</h2></div>
     <ol class="steps">
-      <li><b>카톡·전화 상담</b><span>관심 호실과 희망 업종을 알려주세요.</span></li>
-      <li><b>특별조건 안내</b><span>호실별 분양 조건을 개별로 안내해 드립니다.</span></li>
-      <li><b>현장·홍보관 방문</b><span>상가 현장과 도면을 직접 확인하세요.</span></li>
+      <li><b>전화 상담</b><span>관심 호실과 희망 업종을 말씀해 주시면 담당자가 호실별 분양가를 직접 안내드립니다.</span></li>
+      <li><b>방문 예약</b><span>통화 후 편한 시간으로 홍보관 방문을 예약합니다.</span></li>
+      <li><b>홍보관·현장 확인</b><span>분양 조건표와 상가 현장을 직접 눈으로 확인하세요.</span></li>
       <li><b>즉시 계약</b><span>계약해지분이라 바로 계약할 수 있습니다.</span></li>
     </ol>
   </div>
@@ -358,7 +366,7 @@ else if(h.indexOf('pf.kakao.com')>-1){fbq('track','Contact',{content_name:'상�
           <a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC%20%EC%9E%A5%ED%95%9C%EB%A1%9C%20110" target="_blank" rel="noopener">네이버지도</a>
           <a href="https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%20%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC%20%EC%9E%A5%ED%95%9C%EB%A1%9C%20110" target="_blank" rel="noopener">카카오맵</a>
         </div>
-        <a class="btn kakao" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">카톡으로 방문 예약</a>
+        <a class="btn navy" href="tel:1670-1359">☎ 전화로 방문 예약</a>
       </dl>
       <iframe class="map" title="힐스테이트 장안 센트럴 위치" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%ED%9E%90%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%8A%B8%20%EC%9E%A5%EC%95%88%20%EC%84%BC%ED%8A%B8%EB%9F%B4&amp;z=16&amp;output=embed"></iframe>
     </div>
@@ -379,8 +387,8 @@ else if(h.indexOf('pf.kakao.com')>-1){fbq('track','Contact',{content_name:'상�
 </footer>
 
 <div class="fab">
-  <a class="k" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener"><svg class="kk" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.8 5.3 4.6 6.7l-1 3.6c-.1.4.3.7.6.5l4.2-2.8c.5.1 1.1.1 1.6.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>카톡 상담</a>
-  <a class="t" href="tel:1670-1359">☎ 전화 상담</a>
+  <a class="t" href="tel:1670-1359">☎ 분양가 전화 상담</a>
+  <a class="k" href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener"><svg class="kk" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.8 5.3 4.6 6.7l-1 3.6c-.1.4.3.7.6.5l4.2-2.8c.5.1 1.1.1 1.6.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>통화 예약</a>
 </div>
 
 <div class="lb" id="lb" hidden><button id="lbx" aria-label="닫기">×</button><img id="lbimg" alt=""></div>
