@@ -40,8 +40,18 @@ function doPost(e) {
 
 function doGet() { return out_('alive'); }
 
-function notify_(r) {
+function props_() {
   var P = PropertiesService.getScriptProperties().getProperties();
+  if (!P.SOLAPI_KEY) {   // 속성 이름 칸에 API Key, 값 칸에 Secret을 넣은 경우도 인식
+    Object.keys(P).forEach(function (k) {
+      if (!P.SOLAPI_KEY && /^[A-Z0-9]{16,}$/.test(k) && /^[A-Z0-9]{20,}$/.test(P[k] || '')) { P.SOLAPI_KEY = k; P.SOLAPI_SECRET = P[k]; }
+    });
+  }
+  return P;
+}
+
+function notify_(r) {
+  var P = props_();
   var text = '[장안센트럴 ' + r.kind + ']\n이름: ' + r.name + '\n연락처: ' + r.phone +
     '\n관심: ' + (r.type || '-') + '\n방문희망: ' + (r.when || '-') +
     '\n문의: ' + (r.memo || '-') + '\n유입: 홈페이지 ' + (r.source || '') + '\n접수: ' + r.time;
