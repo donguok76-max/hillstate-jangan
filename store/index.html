@@ -202,6 +202,24 @@ else if(h.indexOf('pf.kakao.com')>-1){fbq('track','Contact',{content_name:'상�
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1467093751706940&ev=PageView&noscript=1"/></noscript>
 <!-- End Meta Pixel -->
+<!-- Danggeun Market Code -->
+<script>
+(function (w, d) {
+if (w.karrotPixel) return;
+var k = { stub: true, queue: [] };
+k.init = function () { k.queue.push(['init', arguments, Date.now()]); };
+k.track = function () { k.queue.push(['track', arguments, Date.now()]); };
+w.karrotPixel = k;
+var s = d.createElement('script');
+s.async = true;
+s.src = 'https://karrot-pixel.business.daangn.com/karrot-pixel.js';
+var f = d.getElementsByTagName('script')[0];
+f && f.parentNode ? f.parentNode.insertBefore(s, f) : d.head.appendChild(s);
+})(window, document);
+window.karrotPixel.init('1796950001384093001');
+window.karrotPixel.track('ViewPage');
+</script>
+<!-- End Danggeun Market Code -->
 </head>
 <body>
 
@@ -497,6 +515,7 @@ else if(h.indexOf('pf.kakao.com')>-1){fbq('track','Contact',{content_name:'상�
       msg.textContent='방문 예약 신청이 접수됐습니다. 담당자가 곧 확인 전화를 드려 예약을 확정해 드릴게요. 급하시면 02-3390-5726로 전화 주세요.';
       f.reset();b.textContent='신청 완료';
       if(window.fbq)fbq('track','Schedule',{content_name:'상가_방문예약'});
+      if(window.karrotPixel)window.karrotPixel.track('Lead');
     }).catch(function(){b.disabled=false;b.textContent='방문 예약 신청';msg.className='msg err';msg.textContent='접수에 실패했어요. 02-3390-5726로 전화 주시면 바로 예약해 드릴게요.';});
   });
   var lb=document.getElementById('lb'),im=document.getElementById('lbimg');
@@ -507,5 +526,10 @@ else if(h.indexOf('pf.kakao.com')>-1){fbq('track','Contact',{content_name:'상�
   document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
 })();
 </script>
+<!-- Danggeun Market Code: 전화·카톡 버튼 클릭도 문의(Lead)로 집계 -->
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"],a[href*="pf.kakao.com"]');if(a&&window.karrotPixel)window.karrotPixel.track('Lead');},true);
+</script>
+<!-- End Danggeun Market Code -->
 </body>
 </html>
