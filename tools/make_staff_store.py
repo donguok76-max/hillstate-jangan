@@ -48,6 +48,8 @@ def build(html, slug, name, title, tel):
 
     # 이름이 들어가는 자리
     html = swap(html, f"상담 {STORE_TEL}", f"상담 {who} {STORE_TEL}", 3)
+    # 큰 버튼은 휴대폰에서 번호가 두 줄로 끊기지 않게 짧게
+    html = swap(html, f"☎ 할인 상담 {who} {STORE_TEL}", f"☎ {who} {STORE_TEL}")
     html = swap(html, f'<a class="hd-tel" href="tel:{STORE_TEL}">☎ {STORE_TEL}</a>',
                 f'<a class="hd-tel" href="tel:{STORE_TEL}"><small>상담 {who}</small>☎ {STORE_TEL}</a>')
     html = swap(html, "@media (max-width:900px){nav{display:none}}",
