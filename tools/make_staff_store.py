@@ -79,6 +79,10 @@ def build(html, slug, name, title, tel):
     html = swap(html, '통화 후, 또는 <a href="#visit">방문 예약</a>에서 날짜·시간을 바로 골라 홍보관 방문을 예약합니다.',
                 "통화나 문자로 날짜·시간을 정해 홍보관 방문을 예약합니다.")
 
+    # 회사 대표번호가 있는 오피스텔 메인으로 빠지는 링크 제거(대표님 지시 2026-12-28)
+    html = swap(html, '<a href="/">오피스텔 안내</a>', "")
+    html = swap(html, ' · <a href="/" style="color:#fff">오피스텔 안내 바로가기</a>', "")
+
     # 이미지 경로(한 단계 아래 폴더)
     html = html.replace('src="img/', 'src="../img/').replace("url('img/", "url('../img/")
 
