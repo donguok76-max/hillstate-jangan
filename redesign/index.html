@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>힐스테이트 장안 센트럴 홈페이지 샘플</title>
+<meta name="claude:search" content="준공된 주거용 오피스텔의 분양 상담 홈페이지 비공개 샘플입니다. 첫 화면 세 가지를 버튼으로 바꿔 보고, 평면에서 방을 눌러 실제 사진을 보고, 위치와 계약 조건을 읽은 뒤 방문 날짜를 고르는 구성입니다. 샘플에서는 예약이 접수되지 않습니다.">
+<meta name="description" content="서울 동대문구 장한로 110, 5호선 장한평역 도보 10분. 준공을 마쳐 실제 집을 보고 계약하는 전용 78㎡ 쓰리룸 주거용 오피스텔.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="힐스테이트 장안 센트럴 | 보고 고르고, 바로 입주하는 집"><meta property="og:description" content="5호선 장한평역 도보 10분 · 전용 78㎡ 쓰리룸 · 즉시 입주"><meta property="og:image" content="https://jangancentral.com/assets/real/r01.jpg"><meta property="og:type" content="website">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard-dynamic-subset.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@200;300;400&family=Noto+Sans+KR:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="site.css">
+<script>
+// 실제 주소에서만 예약 접수와 광고 집계(메타 픽셀)가 켜집니다. 샘플에서는 아무것도 보내지 않습니다.
+const LIVE=/^(www\.)?jangancentral\.com$/.test(location.hostname);
+if(LIVE){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1467093751706940');fbq('track','PageView')}
+</script></head><body>
+<!-- 샘플 전용 시작: 공개할 때 지웁니다 -->
+<div class="pickbar" id="pickbar"><span>대표님 확인용 샘플입니다. 첫 화면을 바꿔 보세요.</span><button type="button" data-h="a">A 외관형</button><button type="button" data-h="b">B 집 안 햇빛형</button><button type="button" data-h="c">C 예약 먼저형</button></div>
+<!-- 샘플 전용 끝 -->
+<header><div><a class="logo" href="#top"><img src="img/mark.png" alt="">힐스테이트 장안 센트럴</a><nav aria-label="주요 메뉴"><a href="#home">집 둘러보기</a><a href="#finish">마감</a><a href="#place">위치</a><a href="#terms">계약 조건</a><a href="https://jangancentral.com/store/">상가</a></nav><a class="call" href="tel:1670-1359">1670-1359</a><a class="btn" href="#visit">방문 예약</a></div></header>
+<main id="top">
+
+<section class="hero ha dark" id="h-a"><img src="img/towers.jpg" alt="아래에서 올려다본 힐스테이트 장안 센트럴 실제 외관"><div><h1>모델하우스 없이, <br>진짜 집으로 모십니다</h1><p>준공을 마친 힐스테이트 장안 센트럴. 직접 보고 고르신 뒤 바로 입주하세요.</p><div class="go"><a class="btn" href="#visit">방문 예약</a><a class="btn line" href="#home">집 둘러보기</a></div><dl><div><dt>위치</dt><dd>장한평역 도보 10분</dd></div><div><dt>규모</dt><dd>지상 20층, 369실</dd></div><div><dt>계약 가능 타입</dt><dd>전용 78㎡ 쓰리룸</dd></div><div><dt>입주</dt><dd>준공 완료, 즉시 입주</dd></div></dl></div></section>
+
+<section class="hero hb" id="h-b" hidden><div class="t"><h1>오늘 햇빛을 보고 <br>고르는 집</h1><p>이미 지어진 집이라 창으로 드는 빛과 창밖 풍경까지 직접 확인하고 계약하실 수 있습니다. 전용 78㎡ 쓰리룸, 즉시 입주.</p><div class="go"><a class="btn" href="#visit">방문 예약</a><a class="btn line" href="#home">집 둘러보기</a></div></div><figure><img src="img/master.jpg" alt="햇빛이 길게 드는 안방 실제 사진"><figcaption class="cap">안방 실제 촬영</figcaption></figure></section>
+
+<section class="hero hc dark" id="h-c" hidden><img src="img/kitchen.jpg" alt="남색 하부장과 밝은 상판의 주방 실제 사진"><div class="t"><div><h1>이 집, <br>언제 보러 오시겠어요?</h1><p>힐스테이트 장안 센트럴 전용 78㎡ 쓰리룸. 준공을 마쳐 바로 입주하실 수 있습니다.</p></div><div class="pick"><b>방문하실 날을 고르세요</b><div class="days" id="days"></div><a class="btn" href="#visit">이 날짜로 예약</a></div></div></section>
+
+<section class="over"><div><h2>5호선 장한평역 <br>걸어서 10분, <br>쓰리룸 힐스테이트</h2><p class="lead">현대건설이 시공한 주거용 오피스텔입니다. 100% 분양을 마친 단지에서 계약이 해지된 전용 78㎡ 호실만 다시 모십니다.</p></div><dl><div><dt>전용면적</dt><dd>78<small>㎡ (약 24평)</small></dd></div><div><dt>방과 욕실</dt><dd>3<small>개</small> · 2<small>개</small></dd></div><div><dt>단지 규모</dt><dd>369<small>실, 지상 20층</small></dd></div><div><dt>주차</dt><dd>365<small>대</small></dd></div><div><dt>입주</dt><dd>즉시</dd></div></dl></section>
+
+<section class="tour" id="home"><div class="t"><h2>평면에서 방을 누르면 <br>실제 집이 보입니다</h2><p class="lead">거실과 방 세 개가 모두 창 쪽으로 나란히 놓인 구조입니다. 욕실과 드레스룸은 그 뒤편에 모았습니다.</p>
+<svg class="plan" viewBox="324 330 340 212" role="img" aria-label="전용 78㎡A 공간 배치. 아래쪽 창을 따라 거실, 침실 두 개, 안방이 나란히 있고 위쪽에 주방, 팬트리, 현관, 세탁실, 욕실, 드레스룸, 부부욕실이 있습니다"></svg>
+<div class="rooms" id="rooms" aria-label="공간 고르기"></div><p class="note">78㎡A 타입의 공간 배치를 단순하게 그린 안내도로 비율은 실제와 다를 수 있습니다. B 타입은 배치가 다릅니다. 사진은 준공된 78타입 호실을 직접 찍은 것이며 밝기만 보정했습니다. 호실마다 구조, 조망, 마감이 다를 수 있습니다.</p></div>
+<figure aria-live="polite"><img id="r-img" src="img/living.jpg" alt="거실 실제 사진"><figcaption><b id="r-n">거실</b><span id="r-t"></span></figcaption></figure></section>
+
+<section class="fin dark" id="finish"><figure><img src="img/kitchen.jpg" loading="lazy" alt="ㄱ자로 꺾인 주방 실제 사진"><figcaption class="cap">주방 실제 촬영</figcaption></figure><div class="g"><div><h2>가전과 수납이 <br>이미 갖춰진 주방</h2><p class="lead">상판이 ㄱ자로 이어져 조리하는 자리가 넉넉하고, 바로 옆에 팬트리와 냉장고 자리가 있습니다.</p></div><div><ul><li><span>조리</span><b>전기쿡탑 3구(하이브리드 또는 인덕션), 기능성 오븐</b></li><li><span>냉장</span><b>콤비냉장고(식기세척기로 변경 가능)</b></li><li><span>상판</span><b>엔지니어드스톤</b></li><li><span>냉방</span><b>시스템 에어컨</b></li><li><span>청소</span><b>빌트인 클리너</b></li><li><span>환기</span><b>무덕트 환기유니트</b></li></ul><p class="note">기본 제공 품목 기준이며 호실에 따라 구성이 다를 수 있습니다.</p></div></div></section>
+
+<section class="light"><div class="t"><h2>방문하시면 <br>햇빛부터 보세요</h2><p class="lead">같은 단지라도 층과 방향에 따라 드는 빛과 보이는 풍경이 다릅니다. 원하시는 시간대로 방문을 잡아 드립니다.</p></div><figure><img src="img/hall.jpg" loading="lazy" alt="끝까지 햇빛이 든 복도 실제 사진"><figcaption>복도</figcaption></figure><figure><img src="img/room.jpg" loading="lazy" alt="창으로 햇빛이 든 침실 실제 사진"><figcaption>침실</figcaption></figure></section>
+
+<section class="place" id="place"><h2>광화문과 여의도까지 <br>갈아타지 않고</h2><p class="lead">5호선 장한평역에서 도심과 여의도로 바로 이어집니다. 주소는 서울 동대문구 장한로 110입니다.</p><ul><li><strong>10<small>분</small></strong><b>5호선 장한평역</b><span>도보 기준</span></li><li><strong>5<small>분</small></strong><b>중랑천 체육공원</b><span>도보 기준</span></li><li><strong>앞</strong><b>공항버스 정류장</b><span>김포·인천공항 방면</span></li><li><strong>15<small>분</small></strong><b>청량리역</b><span>차량 기준</span></li></ul><div class="m"><a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC%20%EC%9E%A5%ED%95%9C%EB%A1%9C%20110" target="_blank" rel="noopener">네이버지도</a><a href="https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%20%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC%20%EC%9E%A5%ED%95%9C%EB%A1%9C%20110" target="_blank" rel="noopener">카카오맵</a><a href="https://www.youtube.com/watch?v=Axe63LKENEo" target="_blank" rel="noopener">입지 영상</a></div><p class="note">이동 시간은 교통 상황과 출발 위치에 따라 다를 수 있습니다.</p></section>
+
+<section class="live"><figure><img src="img/lift.jpg" loading="lazy" alt="검은 석재로 마감한 엘리베이터 홀 실제 사진"><figcaption class="cap">엘리베이터 홀 실제 촬영</figcaption></figure><div class="t"><h2>집 밖으로 나서도 <br>힐스테이트</h2><h3>입주민 시설</h3><p>피트니스센터, 클럽하우스, 상상도서관, 독서실, 동호회실, 코인세탁실, 옥상정원</p><h3>스마트홈 하이오티(Hi-oT)</h3><p>조명과 난방을 조절하고 엘리베이터를 미리 부릅니다.</p><h3>스마트폰 키</h3><p>공동현관을 휴대폰 인증으로 드나듭니다.</p><h3>단지 상가 힐스 에비뉴</h3><p>편의점과 빵집, 치과가 건물 안에 있습니다.</p></div></section>
+
+<section class="terms dark" id="terms"><h2>계약 조건</h2><dl><div><dt>혜택 적용 분양가</dt><dd>7억대~</dd><dd>부가세 포함, 취득세 별도. 호실마다 다릅니다.</dd></div><div><dt>잔금 10%</dt><dd>2년 유예</dd><dd>입주 때 내는 돈의 부담을 줄였습니다.</dd></div><div><dt>입주 시기</dt><dd>바로</dd><dd>이사 날짜와 전세 만기에 맞춰 정하실 수 있습니다.</dd></div></dl><p class="note">계약해지분은 시행사 보유분으로 잔여 세대가 많지 않습니다. 조건은 호실과 계약 내용에 따라 다르고 조기 종료될 수 있습니다. 대출 가능 여부와 한도, 금리는 소득과 신용, 보유 주택 수에 따라 달라지므로 상담 때 확인해 드립니다.</p></section>
+
+<section class="visit" id="visit"><div><h2>실제 집을 <br>보여 드리겠습니다</h2><p class="lead">날짜와 시간을 남겨 주시면 담당자가 확인 전화를 드리고, 보실 호실을 준비해 두겠습니다.</p><dl class="at"><div><dt>홍보관</dt><dd>서울 동대문구 장안동 366-7, 1층 103호</dd></div><div><dt>전화 상담</dt><dd><a href="tel:1670-1359" style="font-weight:600">1670-1359</a></dd></div><div><dt>카카오톡</dt><dd><a href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">채널로 문의하기</a></dd></div></dl></div>
+<form id="vform" novalidate>
+<label for="name">성함<input id="name" name="name" required maxlength="20" autocomplete="name"></label>
+<label for="phone">휴대전화번호<input id="phone" name="phone" type="tel" required inputmode="numeric" autocomplete="tel" maxlength="13" placeholder="010-0000-0000"></label>
+<label for="vdate">방문 날짜<select id="vdate" name="vdate" required><option value="">날짜 선택</option></select></label>
+<label for="vtime">방문 시간<select id="vtime" name="vtime" required><option value="">시간 선택</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option></select></label>
+<details><summary>관심 상품과 문의 내용 추가 (선택)</summary><label for="type">관심 상품<select id="type" name="type"><option>오피스텔 78타입</option><option>단지 내 상가</option><option>둘 다 궁금해요</option></select></label><label for="memo">문의 내용<textarea id="memo" name="memo" rows="3" maxlength="200"></textarea></label></details>
+<input class="hp" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="ag full" for="agree"><input type="checkbox" id="agree" name="agree" value="Y" required><span>상담·방문 예약을 위한 개인정보(성함, 연락처, 방문 일시, 문의 내용) 수집·이용에 동의합니다. 보유기간 6개월. 동의하지 않으시면 전화로 예약하실 수 있습니다. <a href="https://jangancentral.com/privacy/" target="_blank" rel="noopener">개인정보처리방침</a></span></label>
+<button class="btn" type="submit">방문 예약 신청</button><p class="msg" id="vmsg" role="status"></p></form></section>
+</main>
+<footer><div class="f"><a href="https://jangancentral.com/privacy/">개인정보처리방침</a><a href="https://jangancentral.com/store/">단지 내 상가 안내</a><a href="tel:1670-1359">분양 문의 1670-1359</a></div><p>시행 코람코자산신탁 · 시공 현대건설 · 분양대행 주식회사 디케이파트너스 디앤씨</p><p>주식회사 디케이파트너스 디앤씨 · 대표 김동욱 · 사업자등록번호 130-87-09604 · 경기도 성남시 분당구 서현로210번길 1, 4층 405-72</p><p>이 홈페이지의 이미지와 내용은 이해를 돕기 위한 것으로 실제와 다를 수 있으며, 분양 조건은 잔여 호실 상황에 따라 변경될 수 있습니다.</p></footer>
+<div class="bar"><a class="btn" href="tel:1670-1359">전화 상담</a><a class="btn" href="#visit">방문 예약</a></div>
+<script>{
+const $=i=>document.getElementById(i);
+// 첫 화면 고르기 (샘플 전용)
+const bar=$('pickbar');
+if(bar){const bs=[...bar.querySelectorAll('button')],set=k=>{bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.h===k));for(const x of'abc')$('h-'+x).hidden=x!==k};
+bs.forEach(b=>b.onclick=()=>{set(b.dataset.h);history.replaceState(null,'','#'+b.dataset.h);scrollTo(0,0)});set(({'#b':'b','#c':'c'})[location.hash]||'a')}
+// 공간 배치: 분양 안내의 78㎡A 평면을 따라 위치만 단순하게 옮겼습니다 [이름, 사진, 설명, x, y, 너비, 높이]
+const R=[['거실','living','창으로 햇빛이 드는 거실입니다. 벽 한 면은 큰 타일로 마감했습니다.',333,412,88,117],
+['주방','kitchen','ㄱ자로 이어진 상판과 남색 하부장이 실제 마감입니다.',333,340,86,72],
+['팬트리','pantry','주방에서 바로 여는 수납방과 냉장고 자리입니다.',422,340,26,72],
+['침실','room','큰 창이 있는 침실입니다. 같은 쪽에 하나가 더 있습니다.',422,444,72,85],
+['침실 2',null,'',496,444,68,85],
+['복도','hall','현관에서 안방까지 곧게 이어집니다.',422,412,142,31],
+['드레스룸','dress','안방 옆에 선반과 옷걸이 봉이 달린 옷방이 있습니다.',574,340,36,71],
+['안방','master','폭이 넓은 창과 시스템 에어컨이 있는 방입니다.',566,412,89,117],
+['부부욕실','bath','욕조와 큰 거울 수납장이 있는 안방 욕실입니다.',612,340,43,71]];
+const X=[['현관',450,340,43],['세탁실',495,340,34],['욕실',531,340,41]];
+const svg=document.querySelector('.plan');
+svg.innerHTML=X.map(([n,x,y,w])=>`<rect class="x" x="${x}" y="${y}" width="${w}" height="71"/><text class="xt" x="${x+w/2}" y="${y+39}">${n}</text>`).join('')+R.map(([n,p,,x,y,w,h],i)=>{const v=w<45&&n.length>2;return `<g class="${p?'r':''}" data-i="${i}"><rect x="${x}" y="${y}" width="${w}" height="${h}" ${p?'':'fill="#dedbd5"'}/>`+(v?`<text style="font-size:${w<30?8:9.5}px" x="${x+w/2}" y="${y+h/2+(n.length>3?-2:3)}">${n.slice(0,n.length>3?2:n.length)}</text>`+(n.length>3?`<text style="font-size:9.5px" x="${x+w/2}" y="${y+h/2+10}">${n.slice(2)}</text>`:''):`<text ${p?'':'class="xt"'} x="${x+w/2}" y="${y+h/2+4}">${n}</text>`)+'</g>'}).join('')+'<path class="wall" d="M331 338H657V531H331ZM421 444V531M495 444V531M565 444V531M421 444H440M456 444H512M530 444H565M449 338V412M494 338V411M530 338V411M573 338V411M611 338V411"/><path class="win" d="M344 531H408M434 531H482M508 531H552M582 531H640"/>';
+const S=R.map((r,i)=>i).filter(i=>R[i][1]);
+$('rooms').innerHTML=S.map(i=>`<button type="button" data-i="${i}">${R[i][0]}</button>`).join('');
+const room=i=>{const[n,p,t]=R[i];$('r-img').src=`img/${p}.jpg`;$('r-img').alt=n+' 실제 사진';$('r-n').textContent=n;$('r-t').textContent=t;svg.querySelectorAll('.r').forEach(g=>g.classList.toggle('on',g.dataset.i==i));$('rooms').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i))};
+svg.onclick=e=>{const g=e.target.closest('.r');if(g)room(+g.dataset.i)};$('rooms').onclick=e=>{const b=e.target.closest('button');if(b)room(+b.dataset.i)};room(0);
+// 방문 날짜 21일치: 값의 모양은 지금 홈페이지와 같습니다 (예: 12/30(수))
+const wd='일월화수목금토',D=[...Array(21)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()+i);const p=n=>String(n).padStart(2,'0');return{v:`${p(d.getMonth()+1)}/${p(d.getDate())}(${wd[d.getDay()]})`,m:d.getMonth()+1,d:d.getDate(),w:wd[d.getDay()],s:['오늘','내일'][i]||''}});
+D.forEach(x=>$('vdate').add(new Option(x.v+(x.s?' '+x.s:''),x.v)));
+$('days').innerHTML=D.slice(0,8).map(x=>`<button type="button" aria-pressed="false" data-v="${x.v}">${x.s||x.m+'월'}<strong>${x.d} ${x.w}</strong></button>`).join('');
+const mark=()=>$('days').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===$('vdate').value));
+$('days').onclick=e=>{const b=e.target.closest('button');if(b){$('vdate').value=b.dataset.v;$('vdate').dispatchEvent(new Event('input',{bubbles:true}));mark()}};$('vdate').onchange=mark;
+$('phone').oninput=e=>{const d=e.target.value.replace(/\D/g,'').slice(0,11);e.target.value=d.length<4?d:d.length<8?d.slice(0,3)+'-'+d.slice(3):d.slice(0,3)+'-'+d.slice(3,d.length-4)+'-'+d.slice(-4)};
+// 예약 접수: 보내는 곳과 항목 이름은 지금 홈페이지와 똑같습니다. 카톡 알림과 관심고객 시트가 이 값을 읽습니다
+const END='https://script.google.com/macros/s/AKfycbxvYO4mbeC_KOOlYDzJ3eCYIu8r7HjxzzPpDYOiFaY0Ri1_gUA3vkQVBqqMW5YA15jMVw/exec';
+const f=$('vform'),msg=$('vmsg'),say=(t,e)=>{msg.className='msg'+(e?' err':'');msg.textContent=t};
+f.onsubmit=e=>{e.preventDefault();const fd=new FormData(f),g=k=>String(fd.get(k)||''),ph=g('phone').replace(/\D/g,'');
+const bad=[['name',!g('name').trim(),'성함을 입력해 주세요.'],['phone',!/^01[016789]\d{7,8}$/.test(ph),'휴대전화번호를 확인해 주세요.'],['vdate',!g('vdate'),'방문 날짜를 선택해 주세요.'],['vtime',!g('vtime'),'방문 시간을 선택해 주세요.'],['agree',g('agree')!=='Y','개인정보 수집·이용에 동의해 주세요.']];
+bad.forEach(([i,b])=>$(i).setAttribute('aria-invalid',b));const x=bad.find(b=>b[1]);if(x){say(x[2],1);$(x[0]).focus();return}
+const q=new URLSearchParams(location.search),src='오피스텔메인'+(q.get('utm_source')?' / '+q.get('utm_source'):'');
+const body=new URLSearchParams({kind:'방문예약',name:g('name'),phone:ph,when:g('vdate')+' '+g('vtime'),type:g('type')||'오피스텔 78타입',memo:g('memo'),source:src,agree:'Y',website:g('website')});
+if(!LIVE){say('샘플이라 예약이 접수되지 않습니다. 적으신 내용은 어디에도 보내지 않습니다.');return}
+const b=f.querySelector('.btn');b.disabled=true;b.textContent='접수 중';
+fetch(END,{method:'POST',mode:'no-cors',body}).then(()=>{say('방문 예약 신청이 접수됐습니다. 담당자가 확인 전화를 드려 예약을 확정해 드리겠습니다. 급하시면 1670-1359로 전화 주세요.');f.reset();mark();b.textContent='신청 완료';if(window.fbq)fbq('track','Schedule',{content_name:'오피스텔_방문예약'})}).catch(()=>{b.disabled=false;b.textContent='방문 예약 신청';say('접수에 실패했습니다. 1670-1359로 전화 주시면 바로 예약해 드리겠습니다.',1)})};
+// 전화·카톡 누름 집계 (지금 홈페이지와 같은 이름)
+document.addEventListener('click',e=>{const h=e.target.closest?.('a[href]')?.getAttribute('href')||'';if(!window.fbq)return;if(h.startsWith('tel:'))fbq('track','Contact',{content_name:'전화'});else if(h.includes('pf.kakao.com'))fbq('track','Contact',{content_name:'카카오톡'})},true);
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
