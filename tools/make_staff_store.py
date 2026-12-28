@@ -39,8 +39,6 @@ def build(html, slug, name, title, tel):
     html = cut(html, r"<!-- Meta Pixel -->.*?<!-- End Meta Pixel -->\n")
     html = cut(html, r"<!-- Danggeun Market Code -->.*?<!-- End Danggeun Market Code -->\n")
     html = cut(html, r"<!-- Danggeun Market Code: .*?<!-- End Danggeun Market Code -->\n")
-    html = cut(html, r"      if\(window\.fbq\)[^\n]*\n")
-    html = cut(html, r"      if\(window\.karrotPixel\)[^\n]*\n")
 
     # 검색에는 상가 원본 페이지만 나오게
     html = swap(html, '<link rel="canonical" href="https://jangancentral.com/store/">',
@@ -72,15 +70,21 @@ def build(html, slug, name, title, tel):
     html = swap(html, "통화 예약</a>\n</div>", "✉ 문자 상담</a>\n</div>")
     html = swap(html, "방문 전 카톡·전화로", "방문 전 문자·전화로")
 
-    # 방문예약 접수 알림에 담당자 표시
-    html = swap(html, "src='상가페이지'+", f"src='상가페이지({who})'+")
+    # 직원용에는 방문예약 없음(대표님 지시 2026-12-28): 신청 칸, 메뉴, 버튼, 접수 코드 제거
+    html = cut(html, r'<section class="sec" id="visit">.*?</section>\n\n')
+    html = cut(html, r"/\* visit form \*/\n.*?\n\n(?=footer\{)")
+    html = cut(html, r"  // visit form\n.*?\n  \}\);\n(?=  var lb=)")
+    html = swap(html, '<a href="#visit">방문예약</a>', "")
+    html = swap(html, '        <a class="btn navy" href="#visit">📅 날짜·시간 골라 방문 예약</a>\n', "")
+    html = swap(html, '통화 후, 또는 <a href="#visit">방문 예약</a>에서 날짜·시간을 바로 골라 홍보관 방문을 예약합니다.',
+                "통화나 문자로 날짜·시간을 정해 홍보관 방문을 예약합니다.")
 
     # 이미지 경로(한 단계 아래 폴더)
     html = html.replace('src="img/', 'src="../img/').replace("url('img/", "url('../img/")
 
     # 전화번호 전체 교체
     html = html.replace(STORE_TEL, tel)
-    for left in ("3390", "kakao.com/_", "fbq", "karrot", '="img/'):
+    for left in ("3390", "kakao.com/_", "fbq", "karrot", "visit", "vform", "script.google", '="img/'):
         if left in html:
             raise SystemExit(f"교체되지 않고 남은 내용: {left}")
     return html
