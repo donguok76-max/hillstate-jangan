@@ -110,3 +110,8 @@ body{padding-bottom:0}footer{padding-bottom:calc(110px + env(safe-area-inset-bot
 @media(max-width:820px){.town{grid-template-columns:repeat(2,minmax(0,1fr))}.town .t,.town .big{grid-column:1/-1}.town .t{padding:0 0 18px}.town figure:nth-of-type(2){grid-column:1}.town figure:nth-of-type(3){grid-column:2}.town figure:nth-of-type(n+2) img{height:36vw}}
 .town .big img,.town figure:nth-of-type(3) img{object-position:50% 0}
 @media(max-width:820px){.town figure:nth-of-type(n+2){grid-column:1/-1}.town figure:nth-of-type(n+2) img{height:auto;aspect-ratio:2/1}.tour figure img{object-position:50% 72%}}
+
+/* 계약 조건 다섯 가지 */
+.terms dl{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:clamp(36px,4vw,60px)}.terms dl div{grid-column:span 2}.terms dl div:nth-child(n+4){grid-column:span 3}
+.gift{margin-top:22px;padding:14px 18px;background:#f6e9eb;color:var(--wine)}
+@media(max-width:820px){.terms dl{grid-template-columns:minmax(0,1fr);gap:28px}.terms dl div,.terms dl div:nth-child(n+4){grid-column:1}}
