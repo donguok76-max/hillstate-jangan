@@ -1,493 +1,90 @@
 <!DOCTYPE html>
-<html lang="ko">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>힐스테이트 장안 센트럴 | 100% 분양완료 계약해지분 특별혜택</title>
-<meta name="description" content="서울 동대문구 장한로 110, 5호선 장한평역 도보 10분. 힐스테이트 장안 센트럴 100% 분양완료 계약해지분 특별혜택, 78타입 호실별 옵션비 무상지원.">
-<meta property="og:title" content="힐스테이트 장안 센트럴 | 100% 분양완료 계약해지분 특별혜택">
-<meta property="og:description" content="5호선 장한평역 도보 10분 · 호실별 옵션비 무상지원 · 즉시 계약 가능">
-<meta property="og:image" content="https://jangancentral.com/assets/real/r01.jpg">
-<meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
-<style>
-/* 레이아웃: 네이비 헤더 + 풀폭 히어로 → 흰/연회색 교차 섹션, 카톡·전화 플로팅 */
-:root{
-  --navy:#12233D; --navy-2:#1C3356; --gold:#C9973A; --gold-soft:#F5EBD6;
-  --ink:#1A2230; --muted:#5D6778; --line:#E3E6EC; --bg:#FFFFFF; --bg-alt:#F5F6F8;
-  --kakao:#FEE500; --kakao-ink:#191600; --sold:#9AA1AD; --hot:#C8372D;
-  --serif:'Noto Serif KR', 'Apple SD Gothic Neo', serif;
-  --sans:'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-a{color:inherit}
-.wrap{max-width:1120px;margin:0 auto;padding-left:max(20px, env(safe-area-inset-left, 0px));padding-right:max(20px, env(safe-area-inset-right, 0px))}
-h1,h2,h3{text-wrap:balance;margin:0}
-.eyebrow{font-size:12px;letter-spacing:.18em;color:var(--gold);font-weight:700;text-transform:uppercase}
-.sec{padding-block:88px}
-.sec.alt{background:var(--bg-alt)}
-.sec-head{display:grid;gap:10px;margin-bottom:40px}
-.sec-head h2{word-break:keep-all;font-family:var(--serif);font-size:clamp(26px,3.4vw,36px);color:var(--navy)}
-.sec-head p{margin:0;color:var(--muted)}
-
-/* header */
-header{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff}
-.hd{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.brand{font-family:var(--serif);font-size:18px;font-weight:700;text-decoration:none;white-space:nowrap}
-.brand small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.2em;color:var(--gold);font-weight:500}
-nav{display:flex;gap:26px;font-size:14px}
-nav a{text-decoration:none;opacity:.85}
-nav a:hover{opacity:1;color:var(--gold)}
-.hd-tel{font-weight:700;color:var(--gold);text-decoration:none;white-space:nowrap}
-@media (max-width:860px){nav{display:none}}
-
-/* hero */
-.hero{position:relative;color:#fff;background:var(--navy) center/cover no-repeat;background-image:linear-gradient(180deg,rgba(18,35,61,.55),rgba(18,35,61,.85)),url('https://hillstatecentral.web.app/img/hero.c454cd80.jpg')}
-.hero .wrap{padding-block:96px 72px;display:grid;gap:22px}
-.hero .loc{font-size:14px;letter-spacing:.06em;color:var(--gold-soft)}
-.hero h1{font-family:var(--serif);font-size:clamp(32px,5.4vw,56px);line-height:1.2}
-.hero p.lead{margin:0;font-size:clamp(16px,2vw,19px);max-width:36em;opacity:.92}
-.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
-.facts span{border:1px solid rgba(255,255,255,.35);padding:6px 12px;font-size:13px;border-radius:2px}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 24px;font-weight:700;font-size:16px;text-decoration:none;border-radius:4px;border:0;cursor:pointer}
-.btn.kakao{background:var(--kakao);color:var(--kakao-ink)}
-.btn.tel{background:transparent;color:#fff;border:1.5px solid #fff}
-.btn.navy{background:var(--navy);color:#fff}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.kk{width:20px;height:20px}
-
-/* offer band */
-.offer{background:var(--gold-soft);border-bottom:1px solid #E8D6B0}
-.offer .wrap{padding-block:26px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
-.offer-tag{display:inline-block;margin-bottom:6px;padding:3px 10px;background:var(--hot);color:#fff;font-size:13px;font-weight:700;border-radius:4px}
-.offer strong{font-family:var(--serif);font-size:clamp(20px,2.6vw,26px);color:var(--navy)}
-.offer strong em{font-style:normal;color:var(--hot)}
-.offer ul{display:flex;flex-wrap:wrap;gap:6px 18px;list-style:none;margin:6px 0 0;padding:0;font-size:14px;color:var(--muted)}
-.offer li::before{content:"✓ ";color:var(--gold);font-weight:700}
-
-/* overview */
-.ov{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));border-top:2px solid var(--navy)}
-.ov div{padding:20px 4px;border-bottom:1px solid var(--line);display:grid;gap:4px}
-.ov dt{font-size:13px;color:var(--muted)}
-.ov dd{margin:0;font-weight:500}
-
-/* location */
-.loc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
-.loc-grid article{background:var(--bg);padding:26px;display:grid;gap:8px;align-content:start}
-.loc-grid h3{font-size:17px;color:var(--navy)}
-.loc-grid p{margin:0;color:var(--muted);font-size:15px}
-.big{font-family:var(--serif);font-size:30px;color:var(--gold);line-height:1}
-
-/* premium */
-.prem{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
-.prem figure{margin:0;display:grid;gap:12px}
-.prem img{aspect-ratio:16/10;object-fit:cover;width:100%;border-radius:2px}
-.prem figcaption b{display:block;font-size:17px;color:var(--navy)}
-.prem figcaption{color:var(--muted);font-size:15px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:36px}
-.chips span{background:var(--bg);border:1px solid var(--line);padding:8px 14px;font-size:14px;border-radius:2px}
-.opts{margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
-.opt{background:var(--navy);color:#fff;padding:28px;display:grid;gap:14px;align-content:start}
-.opt h3{font-family:var(--serif);font-size:20px;color:var(--gold)}
-.opt ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:15px}
-.opt li::before{content:"· ";color:var(--gold)}
-
-/* units */
-.units{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-@media (max-width:980px){.units{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:520px){.units{grid-template-columns:1fr}}
-.unit{position:relative;background:var(--bg);border:1px solid var(--line);padding:26px 22px;display:grid;gap:10px;align-content:start}
-.unit .tag{justify-self:start;font-size:12px;font-weight:700;padding:4px 10px;border-radius:2px;letter-spacing:.04em}
-.unit h3{font-family:var(--serif);font-size:30px;color:var(--navy);font-variant-numeric:tabular-nums}
-.unit .area{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
-.unit ul{margin:4px 0 0;padding:0;list-style:none;font-size:14px;color:var(--muted);display:grid;gap:4px}
-.unit.sold{background:var(--bg-alt)}
-.unit.sold h3,.unit.sold .area,.unit.sold ul{color:var(--sold)}
-.unit.sold .tag{background:#E4E6EA;color:#6B7280}
-.unit.open{border:2px solid var(--hot);box-shadow:0 10px 30px rgba(200,55,45,.12)}
-.unit.open .tag{background:var(--hot);color:#fff}
-.unit.open .left{font-weight:700;color:var(--hot);font-size:15px}
-.unit.open .btn{margin-top:8px;width:100%}
-.wide{width:100%;margin-top:32px;border:1px solid var(--line)}
-.note{margin-top:18px;font-size:13px;color:var(--muted)}
-
-/* gallery */
-.video{position:relative;aspect-ratio:16/9;max-width:100%;margin-bottom:24px;background:var(--navy)}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.real{margin:0 0 28px}
-.real h3{font-size:17px;color:var(--navy);margin:0 0 4px}
-.real p{margin:0 0 12px;color:var(--muted);font-size:14px}
-.real-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
-.real-grid figure{margin:0}
-.real-grid img{cursor:zoom-in;display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
-.real-grid figcaption{font-size:13px;color:var(--muted);margin-top:4px}
-@media (max-width:600px){.real-grid{grid-template-columns:repeat(2,1fr)}}
-.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
-.gal img{aspect-ratio:4/3;object-fit:cover;width:100%;cursor:zoom-in}
-.lb{position:fixed;inset:0;background:rgba(10,16,28,.92);display:flex;align-items:center;justify-content:center;z-index:100;padding:20px}
-.lb[hidden]{display:none}
-.lb img{max-height:86vh;width:auto}
-.lb button{position:absolute;top:14px;right:18px;background:none;border:0;color:#fff;font-size:36px;cursor:pointer}
-
-/* faq */
-.faq{display:grid;gap:0;border-top:2px solid var(--navy)}
-.faq details{border-bottom:1px solid var(--line);padding:18px 4px}
-.faq summary{cursor:pointer;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:12px}
-.faq summary::after{content:"+";color:var(--gold);font-size:20px;line-height:1}
-.faq details[open] summary::after{content:"−"}
-.faq p{margin:10px 0 0;color:var(--muted)}
-
-/* why & steps */
-.why-grid .big{font-family:var(--serif);font-size:28px;color:var(--gold);line-height:1.1}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:28px;counter-reset:st;list-style:none;padding:0}
-.steps li{background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--navy);padding:20px;counter-increment:st}
-.steps li::before{content:"STEP " counter(st);display:block;font-size:12px;letter-spacing:.14em;color:var(--gold);font-weight:700;margin-bottom:6px}
-.steps b{display:block;color:var(--navy);font-size:17px;margin-bottom:4px}
-.steps span{color:var(--muted);font-size:15px}
-.note{margin:18px 0 0;font-size:13px;color:var(--muted)}
-
-/* contact */
-.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px}
-@media (max-width:800px){.contact{grid-template-columns:1fr}}
-.cinfo{display:grid;gap:18px;align-content:start}
-.cinfo dt{font-size:13px;color:var(--muted)}
-.cinfo dd{margin:2px 0 0;font-weight:500}
-.cinfo .tel-big{font-family:var(--serif);font-size:30px;color:var(--navy);text-decoration:none}
-.maplinks{display:flex;flex-wrap:wrap;gap:8px}
-.maplinks a{font-size:14px;border:1px solid var(--line);padding:8px 12px;text-decoration:none;background:var(--bg)}
-.map{width:100%;min-height:340px;border:0;background:var(--line)}
-
-footer{background:var(--navy);color:#C4CBD8;font-size:13px}
-footer .wrap{padding-block:40px 120px;display:grid;gap:8px}
-footer b{color:#fff;font-family:var(--serif);font-size:16px}
-
-/* floating */
-.fab{position:fixed;right:max(16px, env(safe-area-inset-right, 0px));bottom:calc(16px + env(safe-area-inset-bottom, 0px));display:grid;gap:10px;z-index:60}
-.fab a{display:flex;align-items:center;gap:8px;padding:13px 18px;border-radius:30px;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.18)}
-.fab .k{background:var(--kakao);color:var(--kakao-ink)}
-.fab .r{background:var(--gold);color:#fff}
-.vform details.more{display:grid;gap:14px}
-.vform details.more summary{cursor:pointer;font-size:14px;color:var(--muted);padding:4px 0}
-.vform details.more[open]{gap:14px}
-.vform details.more>label{margin-top:12px}
-.fab .t{background:var(--navy);color:#fff}
-@media (max-width:600px){
-  .fab{left:0;right:0;bottom:0;grid-template-columns:1fr 1fr;gap:0;padding-bottom:env(safe-area-inset-bottom,0px);background:var(--navy)}
-  .fab a{border-radius:0;justify-content:center;box-shadow:none;padding:16px}
-  .sec{padding-block:64px}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-/* visit form */
-.vform{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--gold);padding:28px}
-@media (max-width:700px){.vform{grid-template-columns:1fr;padding:20px}}
-.vform label{display:grid;gap:6px;font-size:14px;font-weight:500;color:var(--navy)}
-.vform input,.vform select,.vform textarea{font:inherit;font-size:16px;padding:12px;border:1px solid #C9CED8;border-radius:4px;background:#fff;color:var(--ink);width:100%}
-.vform .full{grid-column:1/-1}
-.vform .agree{display:flex;gap:8px;align-items:flex-start;font-weight:400;color:var(--muted);font-size:13px}
-.vform .agree input{width:18px;height:18px;margin-top:2px;flex:0 0 auto}
-.vform .hp{position:absolute;left:-9999px}
-.vform button{grid-column:1/-1;font-size:17px;padding:16px}
-.vform .msg{grid-column:1/-1;margin:0;font-weight:700;color:var(--navy)}
-.vform .msg.err{color:var(--hot)}
-.btn.gold{background:var(--gold);color:#fff}
-</style>
-<!-- Meta Pixel -->
+<html lang="ko"><head><meta charset="utf-8"><title>힐스테이트 장안 센트럴 | 100% 분양완료 계약해지분 특별혜택</title>
+<meta name="description" content="서울 동대문구 장한로 110, 5호선 장한평역 도보 10분. 준공을 마쳐 실제 집을 보고 계약하는 전용 78㎡ 쓰리룸 주거용 오피스텔.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="canonical" href="https://jangancentral.com/">
+<meta property="og:title" content="힐스테이트 장안 센트럴 | 보고 고르고, 바로 입주하는 집"><meta property="og:description" content="5호선 장한평역 도보 10분 · 전용 78㎡ 쓰리룸 · 즉시 입주"><meta property="og:image" content="https://jangancentral.com/assets/real/r01.jpg"><meta property="og:type" content="website">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard-dynamic-subset.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@200;300;400&family=Noto+Sans+KR:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="site.css">
 <script>
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
-document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init','1467093751706940');fbq('track','PageView');
-document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
-if(h.indexOf('tel:')===0){fbq('track','Contact',{content_name:'전화'});}
-else if(h.indexOf('pf.kakao.com')>-1){fbq('track','Contact',{content_name:'카카오톡'});}},true);
-</script>
-<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1467093751706940&ev=PageView&noscript=1"/></noscript>
-<!-- End Meta Pixel -->
-</head>
-<body>
-
-<header>
-  <div class="wrap hd">
-    <a class="brand" href="#top">힐스테이트 장안 센트럴<small>HILLSTATE JANGAN CENTRAL</small></a>
-    <nav aria-label="주요 메뉴">
-      <a href="#overview">단지개요</a><a href="#location">입지</a><a href="#premium">프리미엄</a><a href="#unit">세대정보</a><a href="#gallery">갤러리</a><a href="#visit">방문예약</a><a href="#contact">오시는길</a><a href="/store/" style="color:var(--gold);opacity:1;font-weight:700">상가 해지분</a>
-    </nav>
-    <a class="hd-tel" href="tel:1670-1359">☎ 1670-1359</a>
-  </div>
-</header>
-
+// 실제 주소에서만 예약 접수와 광고 집계(메타 픽셀)가 켜집니다. 샘플에서는 아무것도 보내지 않습니다.
+const LIVE=/^(www\.)?jangancentral\.com$/.test(location.hostname);
+if(LIVE){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1467093751706940');fbq('track','PageView')}
+</script></head><body>
+<header><div><a class="logo" href="#top"><img src="img/mark.png" alt="">힐스테이트 장안 센트럴</a><nav aria-label="주요 메뉴"><a href="#home">집 둘러보기</a><a href="#finish">마감</a><a href="#place">위치</a><a href="#terms">계약 조건</a><a href="https://jangancentral.com/store/">상가</a></nav><a class="call" href="tel:1670-1359">1670-1359</a><a class="btn" href="#visit">방문 예약</a></div></header>
 <main id="top">
-<section class="hero">
-  <div class="wrap">
-    <div class="loc">서울 동대문구 장한로 110 · 5호선 장한평역 도보 10분</div>
-    <h1>장안동 중심, 힐스테이트<br>100% 분양완료 계약해지분</h1>
-    <p class="lead">100% 분양완료 계약해지분 특별혜택, 78타입 선착순 계약을 받습니다.</p>
-    <div class="facts"><span>지하 6층 ~ 지상 20층</span><span>총 369실 주거용 오피스텔</span><span>주차 365대</span><span>공항버스 정류장 앞</span></div>
-    <div class="cta">
-      <a class="btn gold" href="#visit">📅 방문 예약하기</a>
-      <a class="btn tel" href="tel:1670-1359">전화 1670-1359</a>
-    </div>
-  </div>
-</section>
 
-<section class="offer" aria-label="2027년 선착순 3개 호실 마지막 특별혜택">
-  <div class="wrap">
-    <div>
-      <span class="offer-tag">2027년 선착순 3개 호실 마지막 특별혜택</span><br>
-      <strong><em>100% 분양완료 계약해지분 특별혜택</em></strong>
-      <ul><li>분양가 10% 할인</li><li>잔금유예 10% 2년 지원</li><li>이자지원 2년</li><li>호실별 옵션비 무상지원</li><li>예약방문 후 계약 시 순금 2돈</li><li>예약방문 후 계약 시 추가 특별혜택</li></ul>
-    </div>
-    <a class="btn navy" href="#visit">방문 예약하고 혜택 받기</a>
-  </div>
-</section>
+<section class="hero ha dark" id="h-a"><img src="img/towers.jpg" alt="아래에서 올려다본 힐스테이트 장안 센트럴 실제 외관"><div><h1>모델하우스 없이, <br>진짜 집으로 모십니다</h1><p>준공을 마친 힐스테이트 장안 센트럴. 직접 보고 고르신 뒤 바로 입주하세요.</p><a class="last" href="#terms">2027년 선착순 3개 호실 마지막 특별혜택</a><div class="go"><a class="btn" href="#visit">방문 예약</a><a class="btn line" href="#home">집 둘러보기</a></div><dl><div><dt>위치</dt><dd>장한평역 도보 10분</dd></div><div><dt>규모</dt><dd>지상 20층, 369실</dd></div><div><dt>계약 가능 타입</dt><dd>전용 78㎡ 쓰리룸</dd></div><div><dt>입주</dt><dd>준공 완료, 즉시 입주</dd></div></dl></div></section>
 
-<section style="background:var(--navy);color:#fff" aria-label="상가 계약해지분 안내">
-  <div class="wrap" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-block:16px">
-    <span><b style="color:var(--gold)">단지 내 상가</b> · 100% 분양완료 후 계약해지분 6호실 공급가 30% 할인(부가세 별도)</span>
-    <a href="/store/" style="color:var(--gold);font-weight:700;text-decoration:none">상가 해지분 보기 →</a>
-  </div>
-</section>
+<section class="over"><div><h2>5호선 장한평역 <br>걸어서 10분, <br>쓰리룸 힐스테이트</h2><p class="lead">현대건설이 시공한 주거용 오피스텔입니다. 100% 분양을 마친 단지에서 계약이 해지된 전용 78㎡ 호실만 다시 모십니다.</p></div><dl><div><dt>전용면적</dt><dd>78<small>㎡ (약 24평)</small></dd></div><div><dt>방과 욕실</dt><dd>3<small>개</small> · 2<small>개</small></dd></div><div><dt>단지 규모</dt><dd>369<small>실, 지상 20층</small></dd></div><div><dt>주차</dt><dd>365<small>대</small></dd></div><div><dt>입주</dt><dd>즉시</dd></div></dl></section>
 
-<section class="sec" id="visit">
-  <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">Visit Reservation</span><h2>홍보관 방문 예약</h2><p>성함·연락처·날짜·시간만 남겨 주세요. 담당자가 확인 전화를 드려 예약을 확정해 드립니다. 예약 후 방문해 계약하시면 순금 2돈을 드립니다.</p></div>
-    <form class="vform" id="vform" novalidate>
-      <label>성함<input name="name" required maxlength="20" autocomplete="name" placeholder="홍길동"></label>
-      <label>연락처<input name="phone" required inputmode="numeric" autocomplete="tel" placeholder="010-0000-0000"></label>
-      <label>방문 희망 날짜<select name="vdate" id="vdate" required></select></label>
-      <label>방문 희망 시간<select name="vtime" required>
-        <option value="">시간 선택</option>
-        <option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option>
-      </select></label>
-      <details class="full more"><summary>관심 상품·문의 내용 추가 (선택)</summary><label class="full">관심 상품<select name="type">
-        <option>오피스텔 78타입</option><option>단지 내 상가</option><option>둘 다 궁금해요</option>
-      </select></label>
-      <label class="full">문의 내용 (선택)<textarea name="memo" rows="3" maxlength="200" placeholder="예) 실입주금, 대출 가능 여부, 실거주/임대 목적 등"></textarea></label></details>
-      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <label class="agree full"><input type="checkbox" name="agree" value="Y" required><span>상담·방문 예약을 위한 개인정보(성함, 연락처, 방문 일시, 문의 내용) 수집·이용에 동의합니다. 보유기간 6개월. <a href="/privacy/" target="_blank" rel="noopener">개인정보처리방침</a></span></label>
-      <button class="btn gold" type="submit">방문 예약 신청</button>
-      <p class="msg" id="vmsg" role="status" aria-live="polite"></p>
-    </form>
-  </div>
-</section>
+<section class="tour" id="home"><div class="t"><h2>평면에서 방을 누르면 <br>실제 집이 보입니다</h2><p class="lead">거실과 방 세 개가 모두 창 쪽으로 나란히 놓인 구조입니다. 욕실과 드레스룸은 그 뒤편에 모았습니다.</p>
+<svg class="plan" viewBox="324 330 340 212" role="img" aria-label="전용 78㎡A 공간 배치. 아래쪽 창을 따라 거실, 침실 두 개, 안방이 나란히 있고 위쪽에 주방, 팬트리, 현관, 세탁실, 욕실, 드레스룸, 부부욕실이 있습니다"></svg>
+<div class="rooms" id="rooms" aria-label="공간 고르기"></div><p class="note">78㎡A 타입의 공간 배치를 단순하게 그린 안내도로 비율은 실제와 다를 수 있습니다. B 타입은 배치가 다릅니다. 사진은 준공된 78㎡A 타입 집을 직접 찍은 것으로 밝기만 보정했습니다. 계약하실 호실은 조망과 마감이 다를 수 있습니다.</p></div>
+<figure aria-live="polite"><img id="r-img" src="img/living.jpg" alt="거실 실제 사진"><figcaption><b id="r-n">거실</b><span id="r-t"></span></figcaption></figure></section>
 
-<section class="sec" id="why">
-  <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">Why Now</span><h2>지금 78타입을 보셔야 하는 이유</h2><p>새로 공급되는 물량이 아니라, 이미 100% 분양이 끝난 단지에서 나온 계약해지분입니다.</p></div>
-    <div class="loc-grid why-grid">
-      <article><span class="big">준공</span><h3>보고 고르는 집</h3><p>이미 지어진 단지라 조감도가 아닌 실제 동·호수와 조망, 마감을 직접 확인하고 계약하실 수 있습니다.</p></article>
-      <article><span class="big">입주</span><h3>기다림 없이 바로 입주</h3><p>공사 기간을 기다릴 필요 없이 계약 후 바로 입주 일정을 잡을 수 있어 이사·전세 만기 일정에 맞추기 좋습니다.</p></article>
-      <article><span class="big">78㎡</span><h3>가족이 사는 판상형 쓰리룸</h3><p>전용 78.38㎡ 판상형 쓰리룸에 거실통합형이 무상 제공되어 3~4인 가족 실거주에 알맞습니다.</p></article>
-      <article><span class="big">혜택</span><h3>처음 부담을 줄인 조건</h3><p>분양가 10% 할인, 잔금유예 10% 2년 지원에 이자지원 2년까지 더해 입주 초기 부담을 덜었습니다.</p></article>
-    </div>
-    <ol class="steps">
-      <li><b>상담 예약</b><span>카톡이나 전화 1670-1359로 원하시는 날짜와 시간을 알려주세요.</span></li>
-      <li><b>홍보관 방문</b><span>혜택 조건과 대출 가능 여부를 상담받고, 남아 있는 호실을 안내받으세요.</span></li>
-      <li><b>호실 선택 · 계약</b><span>마음에 드는 호실로 계약하시면 예약 방문 고객께 순금 2돈을 드립니다.</span></li>
-    </ol>
-    <p class="note">* 분양가 할인은 최초 원분양가 대비 10%이며, 이자지원 2년의 대상 대출과 조건은 상담 때 안내해 드립니다. 혜택은 호실·계약조건에 따라 다르며 조기 종료될 수 있습니다.</p>
-  </div>
-</section>
+<section class="fin dark" id="finish"><figure><img src="img/kitchen.jpg" loading="lazy" alt="ㄱ자로 꺾인 주방 실제 사진"><figcaption class="cap">주방 실제 촬영</figcaption></figure><div class="g"><div><h2>가전과 수납이 <br>이미 갖춰진 주방</h2><p class="lead">상판이 ㄱ자로 이어져 조리하는 자리가 넉넉하고, 바로 옆에 팬트리가 있습니다.</p></div><div><ul><li><span>조리</span><b>전기쿡탑 3구(하이브리드 또는 인덕션), 기능성 오븐</b></li><li><span>상판</span><b>엔지니어드스톤</b></li><li><span>냉방</span><b>시스템 에어컨</b></li><li><span>청소</span><b>빌트인 클리너</b></li><li><span>환기</span><b>무덕트 환기유니트</b></li></ul><p class="note">기본 제공 품목 기준이며 호실에 따라 구성이 다를 수 있습니다.</p></div></div></section>
 
-<section class="sec" id="overview">
-  <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">Overview</span><h2>단지 개요</h2></div>
-    <dl class="ov">
-      <div><dt>위치</dt><dd>서울시 동대문구 장한로 110<br>(구)경남관광호텔 부지</dd></div>
-      <div><dt>규모</dt><dd>지하 6층 ~ 지상 20층, 총 369실</dd></div>
-      <div><dt>타입</dt><dd>38㎡ · 57㎡ · 59㎡ · 78㎡</dd></div>
-      <div><dt>주차</dt><dd>365대</dd></div>
-      <div><dt>입주</dt><dd>준공 완료 · 즉시 입주 가능</dd></div>
-      <div><dt>시공</dt><dd>현대건설 (힐스테이트)</dd></div>
-    </dl>
-    <img class="wide" src="https://hillstatecentral.web.app/img/business.7d107af8.jpg" alt="힐스테이트 장안 센트럴 사업개요" loading="lazy">
-  </div>
-</section>
+<section class="light"><div class="t"><h2>방문하시면 <br>햇빛부터 보세요</h2><p class="lead">같은 단지라도 층과 방향에 따라 드는 빛과 보이는 풍경이 다릅니다. 원하시는 시간대로 방문을 잡아 드립니다.</p></div><figure><img src="img/hall.jpg" loading="lazy" alt="끝까지 햇빛이 든 복도 실제 사진"><figcaption>복도</figcaption></figure><figure><img src="img/room.jpg" loading="lazy" alt="창으로 햇빛이 든 침실 실제 사진"><figcaption>침실</figcaption></figure></section>
 
-<section class="sec alt" id="location">
-  <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">Location</span><h2>입지 환경</h2><p>지하철·공항버스·간선도로를 모두 가까이 둔 장안동 중심 입지입니다.</p></div>
-    <div class="loc-grid">
-      <article><span class="big">10분</span><h3>5호선 장한평역 도보권</h3><p>광화문·여의도 방면 환승 없이 한 번에 이동합니다.</p></article>
-      <article><span class="big">앞</span><h3>공항버스 정류장</h3><p>현장 바로 앞 정류장에서 김포·인천공항 방면 공항버스를 이용할 수 있습니다.</p></article>
-      <article><span class="big">IC</span><h3>동부간선 · 내부순환도로</h3><p>천호대로와 맞닿아 있고 동부간선도로·내부순환도로 진입이 가까워 서울 어디든 빠르게 이동합니다.</p></article>
-      <article><span class="big">15분</span><h3>청량리역 차량 15분대</h3><p>청량리역 GTX-B·C 노선과 면목선 경전철이 계획되어 있어 교통 가치가 더 커질 예정입니다. (개통 일정은 사업 추진에 따라 달라질 수 있음)</p></article>
-    </div>
-    <img class="wide" src="https://hillstatecentral.web.app/img/location.cff86db5.jpg" alt="힐스테이트 장안 센트럴 입지 지도" loading="lazy">
-  </div>
-</section>
+<section class="place" id="place"><h2>광화문과 여의도까지 <br>갈아타지 않고</h2><p class="lead">5호선 장한평역에서 도심과 여의도로 바로 이어집니다. 주소는 서울 동대문구 장한로 110입니다.</p><ul><li><strong>10<small>분</small></strong><b>5호선 장한평역</b><span>도보 기준</span></li><li><strong>5<small>분</small></strong><b>중랑천 체육공원</b><span>도보 기준</span></li><li><strong>앞</strong><b>공항버스 정류장</b><span>김포·인천공항 방면</span></li><li><strong>15<small>분</small></strong><b>청량리역</b><span>차량 기준</span></li></ul><div class="m"><a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC%20%EC%9E%A5%ED%95%9C%EB%A1%9C%20110" target="_blank" rel="noopener">네이버지도</a><a href="https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%20%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC%20%EC%9E%A5%ED%95%9C%EB%A1%9C%20110" target="_blank" rel="noopener">카카오맵</a><a href="https://www.youtube.com/watch?v=Axe63LKENEo" target="_blank" rel="noopener">입지 영상</a></div><p class="note">이동 시간은 교통 상황과 출발 위치에 따라 다를 수 있습니다.</p></section>
 
-<section class="sec" id="premium">
-  <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">Premium</span><h2>힐스테이트 프리미엄</h2></div>
-    <div class="prem">
-      <figure><img src="https://tpgqvfcq.gensparkspace.com/images/rooftop-garden.jpg" alt="옥상정원" loading="lazy"><figcaption><b>옥상 정원</b>도심 속에서 쉬어 갈 수 있는 입주민 전용 정원</figcaption></figure>
-      <figure><img src="https://tpgqvfcq.gensparkspace.com/images/hills-avenue.jpg" alt="힐스 에비뉴 상업시설" loading="lazy"><figcaption><b>힐스 에비뉴</b>단지와 이어진 스트리트형 상업시설</figcaption></figure>
-      <figure><img src="https://hillstatecentral.web.app/img/home7.e2a19acc.png" alt="단지 내 커뮤니티" loading="lazy" style="object-position:top"><figcaption><b>단지 내 커뮤니티</b>피트니스·클럽하우스·상상도서관 등 입주민 전용 시설</figcaption></figure>
-    </div>
-    <div class="chips" aria-label="커뮤니티 시설"><span>피트니스센터</span><span>클럽하우스</span><span>상상도서관</span><span>동호회실</span><span>코인세탁실</span><span>강사실</span><span>독서실</span><span>입주민 회의실</span><span>옥상정원</span></div>
-    <div class="opts">
-      <div class="opt">
-        <h3>기본 제공 품목</h3>
-        <ul><li>기능성 오븐</li><li>전기쿡탑 (3구 하이브리드 / 3구 인덕션 택1)</li><li>시스템 에어컨</li><li>빌트인 클리너</li><li>엔지니어드스톤 주방상판</li></ul>
-      </div>
-      <div class="opt">
-        <h3>힐스테이트 스마트 시스템</h3>
-        <ul><li>하이오티(Hi-oT) 스마트홈: 조명·난방·엘리베이터 호출</li><li>스마트폰 키: 공동현관 무선 인증 출입</li><li>무덕트 환기유니트</li><li>녹물 제로화 시스템</li><li>태양광 발전 (공용 관리비 절감)</li></ul>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="live"><figure><img src="img/lift.jpg" loading="lazy" alt="검은 석재로 마감한 엘리베이터 홀 실제 사진"><figcaption class="cap">엘리베이터 홀 실제 촬영</figcaption></figure><div class="t"><h2>집 밖으로 나서도 <br>힐스테이트</h2><h3>입주민 시설</h3><p>피트니스센터, 클럽하우스, 상상도서관, 독서실, 동호회실, 코인세탁실, 옥상정원</p><h3>스마트홈 하이오티(Hi-oT)</h3><p>조명과 난방을 조절하고 엘리베이터를 미리 부릅니다.</p><h3>스마트폰 키</h3><p>공동현관을 휴대폰 인증으로 드나듭니다.</p></div></section>
 
-<section class="sec alt" id="unit">
-  <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">Unit Plan</span><h2>세대 정보</h2><p>100% 분양완료 계약해지분 특별혜택, 78타입 선착순 계약 중입니다.</p></div>
-    <div class="units">
-      <article class="unit sold"><span class="tag">분양 마감</span><h3>38㎡</h3><div class="area">전용 38.75㎡ / 계약 75.35㎡</div><ul><li>A·B·C타입, 복층 · 기본형</li><li>1~2인 가구</li></ul></article>
-      <article class="unit sold"><span class="tag">분양 마감</span><h3>57㎡</h3><div class="area">전용 57.37㎡ / 계약 111.94㎡</div><ul><li>A·B타입, 복층 · 기본형</li><li>투룸, 2~3인 가구</li></ul></article>
-      <article class="unit sold"><span class="tag">분양 마감</span><h3>59㎡</h3><div class="area">전용 59.03~59.28㎡ / 계약 114.01~114.60㎡</div><ul><li>A~F타입, 복층 · 기본형</li><li>투룸 · 쓰리룸</li></ul></article>
-      <article class="unit open"><span class="tag">계약해지분 특별혜택</span><h3>78㎡</h3><div class="area">전용 78.38㎡ / 계약 152.58㎡</div><ul><li>A타입 90실 · B타입 45실 (6~20층)</li><li>판상형 쓰리룸, 거실통합형 무상 제공</li><li>현관 안심클린존·소셜키친·현관중문 옵션</li></ul><div class="left">계약해지분 · 선착순</div><a class="btn gold" href="#visit">78타입 실물 보러 가기 (방문 예약)</a></article>
-    </div>
-    <p class="note">면적과 구조는 타입별로 차이가 있을 수 있습니다. 정확한 호실과 조건은 상담으로 안내해 드립니다.</p>
-  </div>
-</section>
+<section class="town"><div class="t"><h2>1층에 내려오면 <br>편의점과 빵집</h2><p class="lead">단지 상가 힐스 에비뉴가 같은 건물에 있습니다. 우유 한 팩, 아침 빵 하나는 신호등을 건너지 않고 사 오실 수 있습니다.</p><p class="note">2026년 12월 1일에 촬영했습니다. 입점 매장은 바뀔 수 있습니다.</p></div><figure class="big"><img src="img/plaza.jpg" loading="lazy" alt="단지 광장의 보라색 조형물과 그 뒤로 솟은 건물 실제 사진"><figcaption>단지 광장의 조형물</figcaption></figure><figure><img src="img/gs.jpg" loading="lazy" alt="건물 1층 편의점 실제 사진"><figcaption>1층 편의점</figcaption></figure><figure><img src="img/bakery.jpg" loading="lazy" alt="건물 1층 빵집 실제 사진"><figcaption>1층 빵집</figcaption></figure></section>
 
-<section class="sec" id="gallery">
-  <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">Gallery</span><h2>홍보영상 · 갤러리</h2></div>
-    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Axe63LKENEo?rel=0" title="[입지영상] 힐스테이트 장안 센트럴" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-    <div class="real">
-      <h3>실제 촬영 사진</h3>
-      <p>준공된 단지와 78타입 호실을 직접 찍은 사진입니다. 사진을 누르면 크게 보실 수 있어요.</p>
-      <div class="real-grid">
-        <figure><img src="assets/real/r01.jpg" alt="힐스테이트 장안 센트럴 실제 촬영 단지 외관" loading="lazy" width="1600" height="917"><figcaption>단지 외관</figcaption></figure>
-        <figure><img src="assets/real/r02.jpg" alt="힐스테이트 장안 센트럴 실제 촬영 단지 내 조형물 · 힐스 에비뉴" loading="lazy" width="1200" height="1600"><figcaption>단지 내 조형물 · 힐스 에비뉴</figcaption></figure>
-        <figure><img src="assets/real/r03.jpg" alt="힐스테이트 장안 센트럴 실제 촬영 엘리베이터 홀" loading="lazy" width="1600" height="1200"><figcaption>엘리베이터 홀</figcaption></figure>
-        <figure><img src="assets/real/r04.jpg" alt="힐스테이트 장안 센트럴 실제 촬영 세대 현관" loading="lazy" width="1200" height="1600"><figcaption>세대 현관</figcaption></figure>
-        <figure><img src="assets/real/r05.jpg" alt="힐스테이트 장안 센트럴 실제 촬영 복도" loading="lazy" width="1200" height="1600"><figcaption>복도</figcaption></figure>
-        <figure><img src="assets/real/r06.jpg" alt="힐스테이트 장안 센트럴 실제 촬영 거실" loading="lazy" width="1600" height="1200"><figcaption>거실</figcaption></figure>
-        <figure><img src="assets/real/r07.jpg" alt="힐스테이트 장안 센트럴 실제 촬영 주방" loading="lazy" width="1600" height="1200"><figcaption>주방</figcaption></figure>
-        <figure><img src="assets/real/r08.jpg" alt="힐스테이트 장안 센트럴 실제 촬영 주방 · 팬트리" loading="lazy" width="1600" height="1200"><figcaption>주방 · 팬트리</figcaption></figure>
-        <figure><img src="assets/real/r09.jpg" alt="힐스테이트 장안 센트럴 실제 촬영 침실" loading="lazy" width="1200" height="1600"><figcaption>침실</figcaption></figure>
-        <figure><img src="assets/real/r10.jpg" alt="힐스테이트 장안 센트럴 실제 촬영 안방" loading="lazy" width="1200" height="1600"><figcaption>안방</figcaption></figure>
-        <figure><img src="assets/real/r11.jpg" alt="힐스테이트 장안 센트럴 실제 촬영 드레스룸" loading="lazy" width="1200" height="1600"><figcaption>드레스룸</figcaption></figure>
-        <figure><img src="assets/real/r12.jpg" alt="힐스테이트 장안 센트럴 실제 촬영 세탁실" loading="lazy" width="1200" height="1600"><figcaption>세탁실</figcaption></figure>
-        <figure><img src="assets/real/r13.jpg" alt="힐스테이트 장안 센트럴 실제 촬영 욕실" loading="lazy" width="1200" height="1600"><figcaption>욕실</figcaption></figure>
-      </div>
-    </div>
-    <div class="gal">
-      <img src="https://hillstatecentral.web.app/img/hero.c454cd80.jpg" alt="힐스테이트 장안 센트럴 투시도" loading="lazy">
-      <img src="card/card.jpg?v=1201" alt="100% 분양완료 계약해지분 특별혜택 안내" loading="lazy" style="object-position:top">
-      <img src="https://hillstatecentral.web.app/img/premium.735097b4.jpg" alt="프리미엄 5" loading="lazy" style="object-position:top">
-      <img src="https://tpgqvfcq.gensparkspace.com/images/hero-2.jpg" alt="단지 전경" loading="lazy">
-      <img src="https://tpgqvfcq.gensparkspace.com/images/living-room.jpg" alt="거실" loading="lazy">
-      <img src="https://tpgqvfcq.gensparkspace.com/images/kitchen.jpg" alt="주방" loading="lazy">
-      <img src="https://tpgqvfcq.gensparkspace.com/images/interior-1.jpg" alt="실내 1" loading="lazy">
-      <img src="https://tpgqvfcq.gensparkspace.com/images/interior-2.jpg" alt="실내 2" loading="lazy">
-      <img src="https://tpgqvfcq.gensparkspace.com/images/bathroom.jpg" alt="욕실" loading="lazy">
-      <img src="https://tpgqvfcq.gensparkspace.com/images/garden-2.jpg" alt="옥상정원 2" loading="lazy">
-    </div>
-  </div>
-</section>
-<div class="lb" id="lb" hidden><button type="button" aria-label="닫기" id="lbx">×</button><img id="lbimg" alt=""></div>
+<section class="terms dark" id="terms"><h2>2027년 선착순 <br>3개 호실 마지막 특별혜택</h2><dl><div><dt>분양가</dt><dd>10% 할인</dd><dd>최초 원분양가를 기준으로 할인합니다.</dd></div><div><dt>할인 적용 분양가</dt><dd>7억대~</dd><dd>부가세 포함, 취득세 별도. 호실마다 다릅니다.</dd></div><div><dt>잔금유예 10%</dt><dd>2년 지원</dd><dd>입주 때 내는 돈의 부담을 줄였습니다.</dd></div><div><dt>이자지원</dt><dd>2년</dd><dd>대상 대출과 조건은 상담 때 안내해 드립니다.</dd></div><div><dt>특별 예약 상담 고객</dt><dd>순금 2돈</dd><dd>미리 예약하고 방문해 계약하시면 드립니다.</dd></div><div><dt>호실별 옵션비</dt><dd>무상지원</dd><dd>지원 품목은 상담 때 안내해 드립니다.</dd></div><div><dt>입주 시기</dt><dd>바로</dd><dd>이사 날짜와 전세 만기에 맞춰 정하실 수 있습니다.</dd></div></dl><p class="note">이 조건으로 계약하는 시행사 보유분은 3개 호실이며 선착순입니다. 2026년 12월 28일 기준입니다. 조건은 호실과 계약 내용에 따라 다르고 조기 종료될 수 있습니다. 대출 가능 여부와 한도, 금리는 소득과 신용, 보유 주택 수에 따라 달라지므로 상담 때 확인해 드립니다.</p></section>
 
-<section class="sec alt" id="faq">
-  <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">FAQ</span><h2>자주 묻는 질문</h2></div>
-    <div class="faq">
-      <details><summary>지금 계약할 수 있는 타입은 무엇인가요?</summary><p>전 타입 100% 분양이 완료되었고, 78타입 계약해지분만 선착순으로 계약을 받고 있습니다.</p></details>
-      <details><summary>바로 입주할 수 있나요?</summary><p>준공이 끝난 단지로 계약 후 바로 입주 일정을 잡으실 수 있습니다. 호실별 일정은 상담 때 안내해 드립니다.</p></details>
-      <details><summary>특별혜택은 무엇인가요?</summary><p>계약해지분에 한해 최초 원분양가 대비 10% 할인, 잔금유예 10% 2년 지원, 이자지원 2년, 호실별 옵션비 무상지원이 적용됩니다. 사전 예약 후 방문해 계약하시면 순금 2돈과 추가 특별혜택(전화로 안내)을 드립니다. 혜택은 호실·계약조건에 따라 다르며 조기 종료될 수 있습니다.</p></details>
-      <details><summary>대출은 얼마나 받을 수 있나요?</summary><p>대출 가능 여부와 한도·금리는 개인의 소득과 신용, 보유 주택 수에 따라 달라집니다. 상담 때 조건을 확인해 맞는 방법을 안내해 드립니다.</p></details>
-      <details><summary>잔금유예와 이자지원은 어떻게 되나요?</summary><p>잔금유예 10% 2년 지원, 이자지원 2년입니다. 지원 대상 대출과 한도 등 자세한 조건은 계약 전 상담 때 서면으로 확인해 드립니다.</p></details>
-      <details><summary>주차는 몇 대 가능한가요?</summary><p>총 365대로 세대당 약 1대 수준입니다.</p></details>
-      <details><summary>상담이나 방문은 어떻게 하나요?</summary><p>이 페이지의 <a href="#visit">방문 예약</a>에서 날짜·시간을 바로 고르시거나, 대표전화 1670-1359로 연락 주시면 됩니다.</p></details>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="contact">
-  <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">Contact</span><h2>오시는 길</h2></div>
-    <div class="contact">
-      <dl class="cinfo">
-        <div><dt>대표전화</dt><dd><a class="tel-big" href="tel:1670-1359">1670-1359</a></dd></div>
-        <div><dt>홍보관 (방문 상담)</dt><dd>서울시 동대문구 장안동 366-7, 1층 103호<br><small style="color:var(--muted)">방문 전 <a href="#visit">온라인 예약</a> 또는 전화로 예약해 주세요</small></dd></div>
-        <div><dt>현장 주소</dt><dd>서울시 동대문구 장한로 110<br>(구)경남관광호텔</dd></div>
-        <div><dt>대중교통</dt><dd>지하철 5호선 장한평역 도보 10분</dd></div>
-        <div><dt>자가용</dt><dd>천호대로 이용 · 동부간선도로 장한평 방면</dd></div>
-        <div class="maplinks">
-          <a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC%20%EC%9E%A5%ED%95%9C%EB%A1%9C%20110" target="_blank" rel="noopener">네이버지도</a>
-          <a href="https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%20%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC%20%EC%9E%A5%ED%95%9C%EB%A1%9C%20110" target="_blank" rel="noopener">카카오맵</a>
-        </div>
-        <a class="btn navy" href="#visit">📅 날짜·시간 골라 방문 예약</a>
-        <small style="color:var(--muted)">카톡 문의를 원하시면 <a href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">카카오톡 채널</a>로 남겨 주세요.</small>
-      </dl>
-      <iframe class="map" title="힐스테이트 장안 센트럴 위치" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%ED%9E%90%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%8A%B8%20%EC%9E%A5%EC%95%88%20%EC%84%BC%ED%8A%B8%EB%9F%B4&amp;z=16&amp;output=embed"></iframe>
-    </div>
-  </div>
-</section>
+<section class="visit" id="visit"><div><h2>실제 집을 <br>보여 드리겠습니다</h2><p class="lead">날짜와 시간을 남겨 주시면 담당자가 확인 전화를 드리고, 보실 호실을 준비해 두겠습니다.</p><p class="gift">특별 예약 상담 후 방문해 계약하시면 <b>순금 2돈</b>을 드립니다.</p><dl class="at"><div><dt>홍보관</dt><dd>서울 동대문구 장안동 366-7, 1층 103호</dd></div><div><dt>전화 상담</dt><dd><a href="tel:1670-1359" style="font-weight:600">1670-1359</a></dd></div><div><dt>카카오톡</dt><dd><a href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">채널로 문의하기</a></dd></div></dl></div>
+<form id="vform" novalidate>
+<label for="name">성함<input id="name" name="name" required maxlength="20" autocomplete="name"></label>
+<label for="phone">휴대전화번호<input id="phone" name="phone" type="tel" required inputmode="numeric" autocomplete="tel" maxlength="13" placeholder="010-0000-0000"></label>
+<label for="vdate">방문 날짜<select id="vdate" name="vdate" required><option value="">날짜 선택</option></select></label>
+<label for="vtime">방문 시간<select id="vtime" name="vtime" required><option value="">시간 선택</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option></select></label>
+<details><summary>관심 상품과 문의 내용 추가 (선택)</summary><label for="type">관심 상품<select id="type" name="type"><option>오피스텔 78타입</option><option>단지 내 상가</option><option>둘 다 궁금해요</option></select></label><label for="memo">문의 내용<textarea id="memo" name="memo" rows="3" maxlength="200"></textarea></label></details>
+<input class="hp" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="ag full" for="agree"><input type="checkbox" id="agree" name="agree" value="Y" required><span>상담·방문 예약을 위한 개인정보(성함, 연락처, 방문 일시, 문의 내용) 수집·이용에 동의합니다. 보유기간 6개월. 동의하지 않으시면 전화로 예약하실 수 있습니다. <a href="https://jangancentral.com/privacy/" target="_blank" rel="noopener">개인정보처리방침</a></span></label>
+<button class="btn" type="submit">방문 예약 신청</button><p class="msg" id="vmsg" role="status"></p></form></section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <b>힐스테이트 장안 센트럴</b>
-    <span>서울시 동대문구 장한로 110 · 분양문의 1670-1359</span>
-    <span>시행 코람코자산신탁 · 시공 현대건설 · 분양대행 주식회사 디케이파트너스 디앤씨</span>
-    <span>상호 주식회사 디케이파트너스 디앤씨 · 대표 김동욱 · 사업자등록번호 130-87-09604 · 경기도 성남시 분당구 서현로210번길 1, 4층 405-72</span>
-    <span>본 홈페이지의 이미지와 내용은 이해를 돕기 위한 것으로 실제와 다를 수 있으며, 분양 조건은 잔여 호실 상황에 따라 변경될 수 있습니다.</span>
-    <span><a href="/privacy/" style="color:#fff;font-weight:700">개인정보처리방침</a></span>
-    <span>© 2026 HILLSTATE JANGAN CENTRAL</span>
-  </div>
-</footer>
-
-<div class="fab">
-  <a class="r" href="#visit">📅 방문 예약</a>
-  <a class="t" href="tel:1670-1359">☎ 전화 상담</a>
-</div>
-
-<script>
-(function(){
-  var lb=document.getElementById('lb'),im=document.getElementById('lbimg');
-  document.querySelectorAll('.gal img, .real-grid img').forEach(function(g){g.addEventListener('click',function(){im.src=g.src;im.alt=g.alt;lb.hidden=false;});});
-  function close(){lb.hidden=true;}
-  document.getElementById('lbx').addEventListener('click',close);
-  lb.addEventListener('click',function(e){if(e.target===lb)close();});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
-})();
-</script>
-<script>
-(function(){
-  var ENDPOINT='https://script.google.com/macros/s/AKfycbxvYO4mbeC_KOOlYDzJ3eCYIu8r7HjxzzPpDYOiFaY0Ri1_gUA3vkQVBqqMW5YA15jMVw/exec';
-  var ds=document.getElementById('vdate'),wd='일월화수목금토';if(!ds)return;
-  var o=document.createElement('option');o.value='';o.textContent='날짜 선택';ds.appendChild(o);
-  for(var i=0;i<21;i++){var d=new Date();d.setDate(d.getDate()+i);var mm=('0'+(d.getMonth()+1)).slice(-2),dd=('0'+d.getDate()).slice(-2);
-    var t=mm+'/'+dd+'('+wd[d.getDay()]+')'+(i===0?' 오늘':i===1?' 내일':'');var op=document.createElement('option');op.value=mm+'/'+dd+'('+wd[d.getDay()]+')';op.textContent=t;ds.appendChild(op);}
-  var f=document.getElementById('vform'),msg=document.getElementById('vmsg');
-  f.addEventListener('submit',function(e){e.preventDefault();
-    var fd=new FormData(f),ph=String(fd.get('phone')||'').replace(/\D/g,'');msg.className='msg';
-    if(!String(fd.get('name')||'').trim()){msg.className='msg err';msg.textContent='성함을 입력해 주세요.';return;}
-    if(!/^01[016789]\d{7,8}$/.test(ph)){msg.className='msg err';msg.textContent='휴대폰 번호를 확인해 주세요.';return;}
-    if(!fd.get('vdate')||!fd.get('vtime')){msg.className='msg err';msg.textContent='방문 날짜와 시간을 선택해 주세요.';return;}
-    if(fd.get('agree')!=='Y'){msg.className='msg err';msg.textContent='개인정보 수집·이용에 동의해 주세요.';return;}
-    var q=new URLSearchParams(location.search),src='오피스텔메인'+(q.get('utm_source')?(' / '+q.get('utm_source')):'');
-    var body=new URLSearchParams({kind:'방문예약',name:fd.get('name'),phone:ph,when:fd.get('vdate')+' '+fd.get('vtime'),type:fd.get('type')||'오피스텔 78타입',memo:fd.get('memo')||'',source:src,agree:'Y',website:fd.get('website')||''});
-    var b=f.querySelector('button');b.disabled=true;b.textContent='접수 중...';
-    fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:body}).then(function(){
-      msg.textContent='방문 예약 신청이 접수됐습니다. 담당자가 곧 확인 전화를 드려 예약을 확정해 드릴게요. 급하시면 1670-1359로 전화 주세요.';
-      f.reset();b.textContent='신청 완료';
-      if(window.fbq)fbq('track','Schedule',{content_name:'오피스텔_방문예약'});
-    }).catch(function(){b.disabled=false;b.textContent='방문 예약 신청';msg.className='msg err';msg.textContent='접수에 실패했어요. 1670-1359로 전화 주시면 바로 예약해 드릴게요.';});
-  });
-})();
-</script>
-</body>
-</html>
+<footer><div class="f"><a href="https://jangancentral.com/privacy/">개인정보처리방침</a><a href="https://jangancentral.com/store/">단지 내 상가 안내</a><a href="tel:1670-1359">분양 문의 1670-1359</a></div><p>시행 코람코자산신탁 · 시공 현대건설 · 분양대행 주식회사 디케이파트너스 디앤씨</p><p>주식회사 디케이파트너스 디앤씨 · 대표 김동욱 · 사업자등록번호 130-87-09604 · 경기도 성남시 분당구 서현로210번길 1, 4층 405-72</p><p>이 홈페이지의 이미지와 내용은 이해를 돕기 위한 것으로 실제와 다를 수 있으며, 분양 조건은 잔여 호실 상황에 따라 변경될 수 있습니다.</p></footer>
+<div class="bar"><a class="btn" href="tel:1670-1359">전화 상담</a><a class="btn" href="#visit">방문 예약</a></div>
+<script>{
+const $=i=>document.getElementById(i);
+// 공간 배치: 분양 안내의 78㎡A 평면을 따라 위치만 단순하게 옮겼습니다 [이름, 사진, 설명, x, y, 너비, 높이]
+const R=[['거실','living','창으로 햇빛이 드는 거실입니다. 벽 한 면은 큰 타일로 마감했습니다.',333,412,88,117],
+['주방','kitchen','ㄱ자로 이어진 상판과 남색 하부장이 실제 마감입니다.',333,340,86,72],
+['팬트리','pantry','주방에서 바로 여는 수납방입니다.',422,340,26,72],
+['침실','room','큰 창이 있는 침실입니다. 같은 쪽에 하나가 더 있습니다.',422,444,72,85],
+['침실 2',null,'',496,444,68,85],
+['복도','hall','현관에서 안방까지 곧게 이어집니다.',422,412,142,31],
+['드레스룸','dress','안방 옆에 선반과 옷걸이 봉이 달린 옷방이 있습니다.',574,340,36,71],
+['안방','master','폭이 넓은 창과 시스템 에어컨이 있는 방입니다.',566,412,89,117],
+['세탁실','laundry','수도와 배수구가 있는 세탁 공간이 따로 있습니다.',495,340,34,71],
+['부부욕실','bath','욕조와 큰 거울 수납장이 있는 안방 욕실입니다.',612,340,43,71]];
+const X=[['현관',450,340,43],['욕실',531,340,41]];
+const svg=document.querySelector('.plan');
+svg.innerHTML=X.map(([n,x,y,w])=>`<rect class="x" x="${x}" y="${y}" width="${w}" height="71"/><text class="xt" x="${x+w/2}" y="${y+39}">${n}</text>`).join('')+R.map(([n,p,,x,y,w,h],i)=>{const v=w<45&&n.length>2;return `<g class="${p?'r':''}" data-i="${i}"><rect x="${x}" y="${y}" width="${w}" height="${h}" ${p?'':'fill="#dedbd5"'}/>`+(v?`<text style="font-size:${w<30?8:9.5}px" x="${x+w/2}" y="${y+h/2+(n.length>3?-2:3)}">${n.slice(0,n.length>3?2:n.length)}</text>`+(n.length>3?`<text style="font-size:9.5px" x="${x+w/2}" y="${y+h/2+10}">${n.slice(2)}</text>`:''):`<text ${p?'':'class="xt"'} x="${x+w/2}" y="${y+h/2+4}">${n}</text>`)+'</g>'}).join('')+'<path class="wall" d="M331 338H657V531H331ZM421 444V531M495 444V531M565 444V531M421 444H440M456 444H512M530 444H565M449 338V412M494 338V411M530 338V411M573 338V411M611 338V411"/><path class="win" d="M344 531H408M434 531H482M508 531H552M582 531H640"/>';
+const S=R.map((r,i)=>i).filter(i=>R[i][1]);
+$('rooms').innerHTML=S.map(i=>`<button type="button" data-i="${i}">${R[i][0]}</button>`).join('');
+const room=i=>{const[n,p,t]=R[i];$('r-img').src=`img/${p}.jpg`;$('r-img').alt=n+' 실제 사진';$('r-n').textContent=n;$('r-t').textContent=t;svg.querySelectorAll('.r').forEach(g=>g.classList.toggle('on',g.dataset.i==i));$('rooms').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i))};
+svg.onclick=e=>{const g=e.target.closest('.r');if(g)room(+g.dataset.i)};$('rooms').onclick=e=>{const b=e.target.closest('button');if(b)room(+b.dataset.i)};room(0);
+// 방문 날짜 21일치: 값의 모양은 지금 홈페이지와 같습니다 (예: 12/30(수))
+const wd='일월화수목금토',D=[...Array(21)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()+i);const p=n=>String(n).padStart(2,'0');return{v:`${p(d.getMonth()+1)}/${p(d.getDate())}(${wd[d.getDay()]})`,m:d.getMonth()+1,d:d.getDate(),w:wd[d.getDay()],s:['오늘','내일'][i]||''}});
+D.forEach(x=>$('vdate').add(new Option(x.v+(x.s?' '+x.s:''),x.v)));
+$('phone').oninput=e=>{const d=e.target.value.replace(/\D/g,'').slice(0,11);e.target.value=d.length<4?d:d.length<8?d.slice(0,3)+'-'+d.slice(3):d.slice(0,3)+'-'+d.slice(3,d.length-4)+'-'+d.slice(-4)};
+// 예약 접수: 보내는 곳과 항목 이름은 지금 홈페이지와 똑같습니다. 카톡 알림과 관심고객 시트가 이 값을 읽습니다
+const END='https://script.google.com/macros/s/AKfycbxvYO4mbeC_KOOlYDzJ3eCYIu8r7HjxzzPpDYOiFaY0Ri1_gUA3vkQVBqqMW5YA15jMVw/exec';
+const f=$('vform'),msg=$('vmsg'),say=(t,e)=>{msg.className='msg'+(e?' err':'');msg.textContent=t};
+f.onsubmit=e=>{e.preventDefault();const fd=new FormData(f),g=k=>String(fd.get(k)||''),ph=g('phone').replace(/\D/g,'');
+const bad=[['name',!g('name').trim(),'성함을 입력해 주세요.'],['phone',!/^01[016789]\d{7,8}$/.test(ph),'휴대전화번호를 확인해 주세요.'],['vdate',!g('vdate'),'방문 날짜를 선택해 주세요.'],['vtime',!g('vtime'),'방문 시간을 선택해 주세요.'],['agree',g('agree')!=='Y','개인정보 수집·이용에 동의해 주세요.']];
+bad.forEach(([i,b])=>$(i).setAttribute('aria-invalid',b));const x=bad.find(b=>b[1]);if(x){say(x[2],1);$(x[0]).focus();return}
+const q=new URLSearchParams(location.search),src='오피스텔메인'+(q.get('utm_source')?' / '+q.get('utm_source'):'');
+const body=new URLSearchParams({kind:'방문예약',name:g('name'),phone:ph,when:g('vdate')+' '+g('vtime'),type:g('type')||'오피스텔 78타입',memo:g('memo'),source:src,agree:'Y',website:g('website')});
+if(!LIVE){say('확인용 화면이라 예약이 접수되지 않습니다.');return}
+const b=f.querySelector('.btn');b.disabled=true;b.textContent='접수 중';
+fetch(END,{method:'POST',mode:'no-cors',body}).then(()=>{say('방문 예약 신청이 접수됐습니다. 담당자가 확인 전화를 드려 예약을 확정해 드리겠습니다. 급하시면 1670-1359로 전화 주세요.');f.reset();b.textContent='신청 완료';if(window.fbq)fbq('track','Schedule',{content_name:'오피스텔_방문예약'})}).catch(()=>{b.disabled=false;b.textContent='방문 예약 신청';say('접수에 실패했습니다. 1670-1359로 전화 주시면 바로 예약해 드리겠습니다.',1)})};
+// 전화·카톡 누름 집계 (지금 홈페이지와 같은 이름)
+document.addEventListener('click',e=>{const h=e.target.closest?.('a[href]')?.getAttribute('href')||'';if(!window.fbq)return;if(h.startsWith('tel:'))fbq('track','Contact',{content_name:'전화'});else if(h.includes('pf.kakao.com'))fbq('track','Contact',{content_name:'카카오톡'})},true);
+}</script>
+</body></html>
