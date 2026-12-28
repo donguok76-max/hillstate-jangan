@@ -115,3 +115,5 @@ body{padding-bottom:0}footer{padding-bottom:calc(110px + env(safe-area-inset-bot
 .terms dl{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:clamp(36px,4vw,60px)}.terms dl div{grid-column:span 2}
 .gift{margin-top:22px;padding:14px 18px;background:#f6e9eb;color:var(--wine)}
 @media(max-width:820px){.terms dl{grid-template-columns:minmax(0,1fr);gap:28px}.terms dl div{grid-column:1}}
+/* 일곱 가지: 위 네 칸, 아래 세 칸 */
+@media(min-width:821px){.terms dl{grid-template-columns:repeat(12,minmax(0,1fr))}.terms dl div{grid-column:span 3}.terms dl div:nth-child(n+5){grid-column:span 4}.terms dd:first-of-type{font-size:clamp(30px,3.3vw,52px)}}
