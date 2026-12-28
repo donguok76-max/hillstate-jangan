@@ -10,6 +10,7 @@ from pathlib import Path
 # 주소(jangancentral.com/store/<주소>/), 이름, 직함, 휴대폰
 STAFF = [
     ("noh", "노도현", "부장", "010-7103-1031"),
+    ("kimty", "김태연", "팀장", "010-8496-2122"),
 ]
 
 ROOT = Path(__file__).resolve().parent.parent
