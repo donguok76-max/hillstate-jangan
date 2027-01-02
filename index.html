@@ -6,7 +6,7 @@
 <meta property="og:title" content="힐스테이트 장안 센트럴 | 보고 고르고, 바로 입주하는 집"><meta property="og:description" content="5호선 장한평역 도보 10분 · 전용 78㎡ 쓰리룸 · 즉시 입주"><meta property="og:image" content="https://jangancentral.com/assets/real/r01.jpg"><meta property="og:type" content="website">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard-dynamic-subset.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@200;300;400&family=Noto+Sans+KR:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=20270102">
 <script>
 // 실제 주소에서만 예약 접수와 광고 집계(메타 픽셀)가 켜집니다. 샘플에서는 아무것도 보내지 않습니다.
 const LIVE=/^(www\.)?jangancentral\.com$/.test(location.hostname);
@@ -39,14 +39,15 @@ fbq('init','1467093751706940');fbq('track','PageView')}
 
 <span id="contact"></span><section class="visit" id="visit"><div><h2>실제 집을 <br>보여 드리겠습니다</h2><p class="lead">날짜와 시간을 남겨 주시면 담당자가 확인 전화를 드리고, 보실 호실을 준비해 두겠습니다.</p><p class="gift">방문예약 당일 계약하시면 <b>순금 2돈</b>을 증정합니다.</p><dl class="at"><div><dt>홍보관</dt><dd>서울 동대문구 장안동 366-7, 1층 103호</dd></div><div><dt>전화 상담</dt><dd><a href="tel:1670-1359" style="font-weight:600">1670-1359</a></dd></div><div><dt>카카오톡</dt><dd><a href="https://pf.kakao.com/_CVwxhX/chat" target="_blank" rel="noopener">채널로 문의하기</a></dd></div></dl></div>
 <form id="vform" novalidate>
+<fieldset class="want full" id="want"><legend>어떻게 도와드릴까요?</legend><label><input type="radio" name="want" value="visit"><span>방문하고 싶어요</span></label><label><input type="radio" name="want" value="call"><span>상담 먼저 받을게요</span></label></fieldset>
 <label for="name">성함<input id="name" name="name" required maxlength="20" autocomplete="name"></label>
 <label for="phone">휴대전화번호<input id="phone" name="phone" type="tel" required inputmode="numeric" autocomplete="tel" maxlength="13" placeholder="010-0000-0000"></label>
-<label for="vdate">방문 날짜<select id="vdate" name="vdate" required><option value="">날짜 선택</option></select></label>
-<label for="vtime">방문 시간<select id="vtime" name="vtime" required><option value="">시간 선택</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option></select></label>
+<label for="vdate" hidden>방문 날짜<select id="vdate" name="vdate" required><option value="">날짜 선택</option></select></label>
+<label for="vtime" hidden>방문 시간<select id="vtime" name="vtime" required><option value="">시간 선택</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option></select></label>
 <details><summary>관심 상품과 문의 내용 추가 (선택)</summary><label for="type">관심 상품<select id="type" name="type"><option>오피스텔 78타입</option><option>단지 내 상가</option><option>둘 다 궁금해요</option></select></label><label for="memo">문의 내용<textarea id="memo" name="memo" rows="3" maxlength="200"></textarea></label></details>
 <input class="hp" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-<label class="ag full" for="agree"><input type="checkbox" id="agree" name="agree" value="Y" required><span>상담·방문 예약을 위한 개인정보(성함, 연락처, 방문 일시, 문의 내용) 수집·이용에 동의합니다. 보유기간 6개월. 동의하지 않으시면 전화로 예약하실 수 있습니다. <a href="https://jangancentral.com/privacy/" target="_blank" rel="noopener">개인정보처리방침</a></span></label>
-<button class="btn" type="submit">방문 예약 신청</button><p class="msg" id="vmsg" role="status"></p></form></section>
+<label class="ag full" for="agree"><input type="checkbox" id="agree" name="agree" value="Y" required><span>상담·방문 예약을 위한 개인정보(성함, 연락처, 희망 상담 방법, 방문 일시, 문의 내용) 수집·이용에 동의합니다. 보유기간 6개월. 동의하지 않으시면 전화로 예약하실 수 있습니다. <a href="https://jangancentral.com/privacy/" target="_blank" rel="noopener">개인정보처리방침</a></span></label>
+<button class="btn" type="submit">신청하기</button><p class="msg" id="vmsg" role="status"></p></form></section>
 </main>
 <footer><div class="f"><a href="https://jangancentral.com/privacy/">개인정보처리방침</a><a href="https://jangancentral.com/store/">단지 내 상가 안내</a><a href="tel:1670-1359">분양 문의 1670-1359</a></div><p>시행 코람코자산신탁 · 시공 현대건설 · 분양대행 주식회사 디케이파트너스 디앤씨</p><p>주식회사 디케이파트너스 디앤씨 · 대표 김동욱 · 사업자등록번호 130-87-09604 · 경기도 성남시 분당구 서현로210번길 1, 4층 405-72</p><p>이 홈페이지의 이미지와 내용은 이해를 돕기 위한 것으로 실제와 다를 수 있으며, 분양 조건은 잔여 호실 상황에 따라 변경될 수 있습니다.</p></footer>
 <div class="bar"><a class="btn" href="tel:1670-1359">전화 상담</a><a class="btn" href="#visit">방문 예약</a></div>
@@ -77,14 +78,18 @@ $('phone').oninput=e=>{const d=e.target.value.replace(/\D/g,'').slice(0,11);e.ta
 // 예약 접수: 보내는 곳과 항목 이름은 지금 홈페이지와 똑같습니다. 카톡 알림과 관심고객 시트가 이 값을 읽습니다
 const END='https://script.google.com/macros/s/AKfycbxvYO4mbeC_KOOlYDzJ3eCYIu8r7HjxzzPpDYOiFaY0Ri1_gUA3vkQVBqqMW5YA15jMVw/exec';
 const f=$('vform'),msg=$('vmsg'),say=(t,e)=>{msg.className='msg'+(e?' err':'');msg.textContent=t};
+// 방문 / 상담 먼저: 상담을 고르면 날짜와 시간 칸을 숨깁니다. 고른 값은 카톡 알림의 구입목적 칸과 시트의 통화가능/방문일시 칸에 들어갑니다
+const pick=()=>{const w=f.want.value;['vdate','vtime'].forEach(i=>$(i).parentNode.hidden=w!=='visit');f.querySelector('.btn').textContent=w==='visit'?'방문 예약 신청':w==='call'?'상담 신청':'신청하기'};
+$('want').onchange=()=>{$('want').removeAttribute('aria-invalid');say('');pick()};pick();
 f.onsubmit=e=>{e.preventDefault();const fd=new FormData(f),g=k=>String(fd.get(k)||''),ph=g('phone').replace(/\D/g,'');
-const bad=[['name',!g('name').trim(),'성함을 입력해 주세요.'],['phone',!/^01[016789]\d{7,8}$/.test(ph),'휴대전화번호를 확인해 주세요.'],['vdate',!g('vdate'),'방문 날짜를 선택해 주세요.'],['vtime',!g('vtime'),'방문 시간을 선택해 주세요.'],['agree',g('agree')!=='Y','개인정보 수집·이용에 동의해 주세요.']];
-bad.forEach(([i,b])=>$(i).setAttribute('aria-invalid',b));const x=bad.find(b=>b[1]);if(x){say(x[2],1);$(x[0]).focus();return}
+const call=g('want')==='call';
+const bad=[['want',!g('want'),'방문과 상담 중 하나를 선택해 주세요.'],['name',!g('name').trim(),'성함을 입력해 주세요.'],['phone',!/^01[016789]\d{7,8}$/.test(ph),'휴대전화번호를 확인해 주세요.'],['vdate',!call&&!g('vdate'),'방문 날짜를 선택해 주세요.'],['vtime',!call&&!g('vtime'),'방문 시간을 선택해 주세요.'],['agree',g('agree')!=='Y','개인정보 수집·이용에 동의해 주세요.']];
+bad.forEach(([i,b])=>$(i).setAttribute('aria-invalid',b));const x=bad.find(b=>b[1]);if(x){say(x[2],1);(x[0]==='want'?f.want[0]:$(x[0])).focus();return}
 const q=new URLSearchParams(location.search),src='오피스텔메인'+(q.get('utm_source')?' / '+q.get('utm_source'):'');
-const body=new URLSearchParams({kind:'방문예약',name:g('name'),phone:ph,when:g('vdate')+' '+g('vtime'),type:g('type')||'오피스텔 78타입',memo:g('memo'),source:src,agree:'Y',website:g('website')});
+const body=new URLSearchParams({kind:call?'상담먼저':'방문예약',name:g('name'),phone:ph,when:call?'방문 전 전화 상담':g('vdate')+' '+g('vtime'),type:g('type')||'오피스텔 78타입',memo:g('memo'),source:src,agree:'Y',website:g('website')});
 if(!LIVE){say('확인용 화면이라 예약이 접수되지 않습니다.');return}
 const b=f.querySelector('.btn');b.disabled=true;b.textContent='접수 중';
-fetch(END,{method:'POST',mode:'no-cors',body}).then(()=>{say('방문 예약 신청이 접수됐습니다. 담당자가 확인 전화를 드려 예약을 확정해 드리겠습니다. 급하시면 1670-1359로 전화 주세요.');f.reset();b.textContent='신청 완료';if(window.fbq)fbq('track','Schedule',{content_name:'오피스텔_방문예약'})}).catch(()=>{b.disabled=false;b.textContent='방문 예약 신청';say('접수에 실패했습니다. 1670-1359로 전화 주시면 바로 예약해 드리겠습니다.',1)})};
+fetch(END,{method:'POST',mode:'no-cors',body}).then(()=>{say(call?'상담 신청이 접수됐습니다. 담당자가 전화로 안내해 드리겠습니다. 급하시면 1670-1359로 전화 주세요.':'방문 예약 신청이 접수됐습니다. 담당자가 확인 전화를 드려 예약을 확정해 드리겠습니다. 급하시면 1670-1359로 전화 주세요.');f.reset();b.textContent='신청 완료';if(window.fbq)fbq('track',call?'Lead':'Schedule',{content_name:call?'오피스텔_상담먼저':'오피스텔_방문예약'})}).catch(()=>{b.disabled=false;pick();say('접수에 실패했습니다. 1670-1359로 전화 주시면 바로 '+(call?'상담':'예약')+'해 드리겠습니다.',1)})};
 // 전화·카톡 누름 집계 (지금 홈페이지와 같은 이름)
 document.addEventListener('click',e=>{const h=e.target.closest?.('a[href]')?.getAttribute('href')||'';if(!window.fbq)return;if(h.startsWith('tel:'))fbq('track','Contact',{content_name:'전화'});else if(h.includes('pf.kakao.com'))fbq('track','Contact',{content_name:'카카오톡'})},true);
 }</script>
